@@ -1,0 +1,1 @@
+world projection: 3 seeds; stock fog, atlas routes vs actual travel and pure queries OK

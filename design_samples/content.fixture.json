@@ -1,0 +1,71 @@
+{
+  "fixtureVersion": 1,
+  "rulesVersion": "m0-proposal.1",
+  "kind": "design-only",
+  "items": [
+    {
+      "id": "item.dawn_grass",
+      "unit": "株",
+      "price": 3
+    },
+    {
+      "id": "item.dose",
+      "unit": "剂",
+      "price": 8
+    },
+    {
+      "id": "item.residue",
+      "unit": "份",
+      "price": 1
+    },
+    {
+      "id": "money.coin",
+      "unit": "枚",
+      "price": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe.basic_med",
+      "inputs": {
+        "item.dawn_grass": 2
+      },
+      "outputs": {
+        "item.dose": 1
+      },
+      "hours": 2,
+      "successBp": 10000
+    },
+    {
+      "id": "recipe.training_fault",
+      "inputs": {
+        "item.dawn_grass": 2
+      },
+      "outputs": {
+        "item.residue": 1
+      },
+      "hours": 2,
+      "condition": "forced_failure_fixture_only"
+    }
+  ],
+  "regions": [
+    "region.river",
+    "region.foothill"
+  ],
+  "routes": [
+    {
+      "id": "route.bridge",
+      "from": "region.river",
+      "to": "region.foothill",
+      "normalHours": 3,
+      "bidirectional": true
+    },
+    {
+      "id": "route.detour",
+      "from": "region.foothill",
+      "to": "region.river",
+      "normalHours": 8,
+      "bidirectional": true
+    }
+  ]
+}

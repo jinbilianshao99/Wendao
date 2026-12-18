@@ -1,0 +1,20 @@
+{
+  "result": "PASS",
+  "entry": "bash 开始试玩.sh",
+  "runtime": "extracted runtime/linux-x64/electron",
+  "display": "Ozone headless, no physical screen",
+  "sandbox_not_disabled": true,
+  "network_listener": false,
+  "start": {
+    "name": "无名行者",
+    "seed": 101,
+    "tick": 0,
+    "nav": [
+      "山河",
+      "人物",
+      "药市",
+      "论剑",
+      "手记"
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "worker_sha256": "4c7df1018057bfe3a0003314ccba324da9cfe06b50a08bf367db99435846bc18",
+  "results": {
+    "T18 incompatible major rejected": {
+      "result": "PASS",
+      "evidence": "VERSION_MISMATCH"
+    },
+    "T18 query purity, stale commands, unknown action & invalid slot": {
+      "result": "PASS",
+      "evidence": [
+        "STALE_TICK",
+        "UNKNOWN_ACTION",
+        "BAD_SLOT"
+      ]
+    },
+    "T18 read-only permission": {
+      "result": "PASS",
+      "evidence": "NO_CAPABILITY"
+    },
+    "T18 idempotent retry and conflicting key": {
+      "result": "PASS",
+      "evidence": {
+        "tick": 2,
+        "dedup_tx": 2,
+        "conflict": "ID_CONFLICT"
+      }
+    },
+    "T18 pull Delta, stale projection resync, forbidden actor": {
+      "result": "PASS",
+      "evidence": {
+        "pull_delta_from_to": [
+          0,
+          1
+        ],
+        "stale": "RESYNC_NEEDED",
+        "bad_actor": "FORBIDDEN",
+        "snapshot_tick": "RESYNC_NEEDED"
+      }
+    },
+    "T18 oversized frame terminates or rejects": {
+      "result": "PASS",
+      "evidence": {
+        "declaredBytes": 1048577,
+        "response": "FRAME_TOO_LARGE"
+      }
+    },
+    "T18 short frame and fresh process reconnect": {
+      "result": "PASS",
+      "evidence": {
+        "fresh_snapshot_tick": 0
+      }
+    },
+    "T16 720h save/terminate/load + 720h vs uninterrupted 1440h": {
+      "result": "PASS",
+      "evidence": {
+        "tick": 1440,
+        "sha720": "c72ace01a209e2f06ca036a6b121fa69cb9fcf3dfbaac6b35420714dd09050cd",
+        "sha1440": "16ce3aea6fc9868b346d6608986e3affe62ec0aca43839d278968adeea5572d9"
+      }
+    },
+    "T03 player-visible map projection across 20 fresh processes; full BFS belongs to topology tests": {
+      "result": "PASS",
+      "evidence": {
+        "101": "b43ac55de1cfb0334671d5fea4be8436a5df635503779f2509297647feb6c990",
+        "211": "c1c093fa1ded26bd4fbfccc94b67f9f1d69ab733cb2c6fe082322f7e7162e151",
+        "307": "8e1ed1ec1713588b154ec7dbfe43d753e09f00dc1a0c2e046f90245e8a9aa4f6",
+        "401": "315e8c8ea0848c6bd3f3d97b3c527ceaed9d98843e46eaa360020d69886c47db",
+        "503": "c85c69d7d44694d9252f683f6595602f17b871a2383743e06844a54e664e1744",
+        "601": "95a6232a5e0f2c2e14e90354f74c8996049a8c0c5a7d9c65ee33a90f2a8a72eb",
+        "701": "e8fade0c7e1e902f3a59f37701efc76dc1ac20ec5892d11257704ebd5faecb71",
+        "809": "1b26ae5d900722acd44f735fea421c7ea9ecd4374cf43926a754880e9ff22877",
+        "907": "ea8b0ade1a43d71ef9472504ef1f40fd85e4d4a0fe07d1b2cd3e669b29538419",
+        "1009": "377d024fdf8aeb2b7e2a30d48b3c35efc83bc1cbd06dcada4d12bf0c340b5ebe"
+      }
+    },
+    "M5 first-loop commands actually change player/region/stock; no human claim": {
+      "result": "PASS",
+      "evidence": {
+        "name": "青溪游侠",
+        "first_region": 1,
+        "last_region": 6,
+        "last_tick": 18
+      }
+    },
+    "T16 missing-slot rejection without mutation, original slot recoverable": {
+      "result": "PASS",
+      "evidence": "NO_SAVE"
+    },
+    "T16 generation failpoints, v1 synthetic migration and copy-on-write, future/content mismatch": {
+      "result": "PASS",
+      "evidence": {
+        "write_faults": [
+          "SAVE_IO",
+          "SAVE_IO"
+        ],
+        "fixtures": {
+          "v1": "loaded to equivalent hash, resaved to v2",
+          "future": "SAVE_VERSION",
+          "missingcontent": "CONTENT_MISMATCH"
+        }
+      }
+    },
+    "T16 explicitly restore previous generation": {
+      "result": "PASS",
+      "evidence": {
+        "previous_tick": 1,
+        "latest_tick": 7
+      }
+    },
+    "M2/M5 player perception: fog, local exits and retained non-updating observations": {
+      "result": "PASS",
+      "evidence": {
+        "initial_unseen": 31,
+        "last_seen": 0,
+        "current_tick": 28
+      }
+    },
+    "T16 direct checkpoint agrees with independent offline journal replay; damaged checkpoint rejected": {
+      "result": "PASS",
+      "evidence": {
+        "tick": 63,
+        "journey": [
+          1,
+          9
+        ],
+        "matched_hash": "ad9ef41b18a25cd40235725e747d1ec80a187721acc753f4891960ad32a0f8ef",
+        "journalEntries": 4,
+        "damaged_exit": 2,
+        "damaged_load": "SAVE_CHECKSUM"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+PASS: opening 闻踪 does not mutate the world
+PASS: keyboard seek produced real NPC 程修士54 at tick 1
+PASS: 引路采药 resolved case 2; tick 1→4
+PASS: real coordinate click opens the direct cause in the notebook
+PASS: renderer reload preserves resolved encounter
+QA08_UI_OK {"mode":"guide","checks":["opening 闻踪 does not mutate the world","keyboard seek produced real NPC 程修士54 at tick 1","引路采药 resolved case 2; tick 1→4","real coordinate click opens the direct cause in the notebook","renderer reload preserves resolved encounter"],"evidence":{"positions":[],"verification":[],"trusted":["新建旅程","闻踪","打听乡闻","引路采药"],"history":[{"id":2,"parent":0,"region":1,"text":"程修士54备修时清点行囊，缺一株晨露草作药引，于是在本地求助。","tick":0},{"id":3,"parent":2,"region":1,"text":"你当面向程修士54问清药引之事。","tick":0},{"id":8,"parent":3,"region":1,"text":"你引程修士54走到本地药圃，认出晨露草；对方亲采了一株，记下这次相助。","tick":1}],"visibleCause":"追溯来由\n第 0 时 · 你当面向程修士54问清药引之事。","feedback":"引路采药已提交。时刻 1 → 4。 "}}

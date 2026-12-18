@@ -1,0 +1,4 @@
+MARKET_OK purchase→brew paid 4; desktop 1920×1080 + laptop 1280×720, no horizontal overflow
+COMBAT_OK guard→yield; forecast from worker, terminal state observed
+COURIER_TOUCH_OK accepted from 谢修士2→region 6; 720×600 keyboard to map, no overflow
+PLAY_UI_OK Electron 45.8.1

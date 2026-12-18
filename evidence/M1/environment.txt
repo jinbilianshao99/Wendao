@@ -1,0 +1,8 @@
+Linux x86_64
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+c++ (Debian 14.2.0-19) 14.2.0
+cmake version 3.31.10
+1.13.2.git.kitware.jobserver-pipe-1
+Python 3.12.16
+Catch2 3.7.1 (Debian libcatch2-dev 3.7.1-0.5; test executable only)
+CMake generator: Ninja; language: C++20.

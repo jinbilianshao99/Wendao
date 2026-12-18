@@ -1,0 +1,7 @@
+ASCENSION-REPLAY 1
+seed 101
+observe 0 50
+pause 1
+observe 2 50
+pause 71
+end 72

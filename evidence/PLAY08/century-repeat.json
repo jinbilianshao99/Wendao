@@ -1,0 +1,46 @@
+{
+  "seed": 101,
+  "runs": 2,
+  "yearsPerRun": 100,
+  "annualReportsIdentical": true,
+  "streamSHA256": "3831963b257a098a1686ea3652c5cea5ca44422c50cdcbb25d91647be907e4ac",
+  "violationsEachYear": 0,
+  "last": {
+    "alive": 1169,
+    "births": 1222,
+    "deaths": 1053,
+    "deciders": 1089,
+    "diverse": 1089,
+    "events": 11745448,
+    "everMissedRation": 0,
+    "failures": 77,
+    "hash": "c16950c212b05353d3fff08e02944117c6df5190d1645882dc6354e71324575f",
+    "invariantViolations": 0,
+    "items": 24,
+    "jobs": [
+      0,
+      1980560,
+      6564369,
+      0,
+      618104,
+      383107,
+      0,
+      628305
+    ],
+    "nonwaiting": 10174445,
+    "promotions": 2261,
+    "realms": [
+      602,
+      1,
+      1,
+      2,
+      563
+    ],
+    "regions": 32,
+    "sects": 8,
+    "seed": 101,
+    "tick": 864000,
+    "withoutAlternative": 0,
+    "year": 100
+  }
+}

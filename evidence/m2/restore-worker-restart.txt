@@ -1,0 +1,2 @@
+PASS | mutation+travel -> 720h save -> new worker -> 1440h, projection and canonical digest identical; loaded in 37.708 ms, CLI replay audit agrees
+saved=c3d5185bbc23631683023f9626abaf871a9a45fee3d7b4f7c82c813687e2eed5 continued=b43c49e0766efbb0ac0455a11d503304e04f46a3c7982a3969f22f5d3d271163 observedOriginAt=1

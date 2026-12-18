@@ -1,0 +1,42 @@
+{
+  "utc": "2026-12-18T06:05:40.028291+00:00",
+  "worker_sha256": "2e0a56e4d15905fbfa6a846405c3f075ce295bea2c8ae5585b11e966b99e12bf",
+  "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "logical_cpus_visible": 9,
+  "years": 100,
+  "seeds": [
+    101
+  ],
+  "runs_per_seed": 2,
+  "warmup_requested": false,
+  "paired_yearly_rows_checked": 100,
+  "results": {
+    "101": {
+      "runs_completed": 2,
+      "median_wall_s": 20.2216655,
+      "max_sampled_rss_kib": 10328,
+      "end_alive": 1161,
+      "end_hash": "a9eeea31f753151c53001d957720d1589b520935d571c47b9ab313c6e6e26801",
+      "population_band_200_2000": true,
+      "max_10y_hwm_growth_after_y10_pct": 9.978
+    }
+  },
+  "method": "single worker per run, /proc VmHWM poll 15ms; child CPU delta, monotonic wall. Annual memory timestamps depend on stdout flushing.",
+  "not_covered": [
+    "reference hardware",
+    "full-detail vs LOD",
+    "actual players and 1080p frame timing",
+    "internal inventories/causal ledger and per-actor alternative-action history absent from public counters"
+  ],
+  "quality_signals": {
+    "101": {
+      "decades_recorded": 10,
+      "min_decade_diversity_pct": 98.216,
+      "max_decade_failed_noalt_pct_proxy": 0.0,
+      "ever_missed_at_least_one_ration_at_endpoint_not_30d_control": 0
+    }
+  },
+  "seeds_within_population_band": 1,
+  "execution": "PASS (observable protocol checks; see not_covered, quality counters and gates separately)"
+}

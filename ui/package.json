@@ -1,0 +1,29 @@
+{
+  "name": "wendao-cangsheng-desktop",
+  "version": "0.10.0",
+  "private": true,
+  "description": "问道苍生 · 山河列宗 · 单机桌面客户端",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && node desktop/build.cjs",
+    "start": "electron .",
+    "test": "node --test tests/*.test.cjs",
+    "smoke": "node tests/live-worker.cjs",
+    "pretest": "node desktop/build.cjs",
+    "smoke:desktop": "electron tests/electron-smoke.cjs"
+  },
+  "dependencies": {
+    "pixi.js": "8.23.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "electron": "45.8.1",
+    "esbuild": "0.25.12",
+    "jsdom": "26.1.0",
+    "typescript": "5.9.3"
+  }
+}

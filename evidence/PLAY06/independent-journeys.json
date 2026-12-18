@@ -1,0 +1,380 @@
+{
+  "binary_sha256": "5c711ce867d794a6779754777bdecd49a74c5b5a8bb0cf28433873bb85ac6c48",
+  "seed": 101,
+  "tests": {
+    "M5_SQlite_migration": {
+      "status": "PASS",
+      "evidence": {
+        "old_file_sha256": "b35a62eaf5256f5875bfc9beb6394dddd0dce16eb86ec8d034e30d5c97cb7a37",
+        "old_binary_sha256": "2a192d34cd35a94c74a86827b85fe643f96047ea7b212f85e3bf0dff87a55ca3",
+        "old_tick": 4,
+        "new_tick": 5,
+        "original_generation_recovered": true
+      },
+      "seconds": 0.715
+    },
+    "market": {
+      "status": "PASS",
+      "evidence": {
+        "start": "a294251e90c21a79c3de7e919072aa29a7f8b130ae959e9b2545834a178826fb",
+        "end": "c8ff8196e79e4a6b7c6b2c790c60b22631f760b8e54781edcf08a446216aaf14",
+        "tick": 5,
+        "trade_deltas": [
+          [
+            "buy herb",
+            4,
+            20
+          ],
+          [
+            "buy herb",
+            4,
+            16
+          ],
+          [
+            "brew",
+            1
+          ],
+          [
+            "sell elixir",
+            10,
+            26
+          ]
+        ],
+        "reason_empty_sale": [
+          "MARKET_NO_ITEM",
+          "MARKET_NO_ITEM"
+        ],
+        "paths": {
+          "pilgrim": 1,
+          "herbalist": 3,
+          "duelist": 0
+        }
+      },
+      "seconds": 0.364
+    },
+    "combat": {
+      "status": "PASS",
+      "evidence": {
+        "start": "a294251e90c21a79c3de7e919072aa29a7f8b130ae959e9b2545834a178826fb",
+        "end": "1b9b1facac427012d015fa20da9fc2be26ed0ea774f7915fe827726cda801312",
+        "end_alternate": "987bd9d235ba4615bd0ecf7b6abb49ec679a13d09740f3a43f63e0248f1e833a",
+        "result": "第9合：对手抱元回息。你拂云指使对方定力 −1。 你胜了这场论道。 对方需要十二时辰调息。",
+        "alternate": "你拱手认负，对方收式，双方都不再受击。",
+        "invalid_move_and_post_settle": [
+          "BAD_COMBAT_MOVE",
+          "NO_COMBAT"
+        ],
+        "paths": {
+          "pilgrim": 1,
+          "herbalist": 1,
+          "duelist": 2
+        }
+      },
+      "seconds": 1.916
+    },
+    "travel": {
+      "status": "PASS",
+      "evidence": {
+        "start": "a294251e90c21a79c3de7e919072aa29a7f8b130ae959e9b2545834a178826fb",
+        "end": "6fde23d19659e3ec268a60c875a7a93ee0fcd4d31eb139ea1c88f6825a5a9bb9",
+        "from": 1,
+        "to": 6,
+        "progress_before": 0,
+        "progress_after": 32,
+        "paths": {
+          "pilgrim": 8,
+          "herbalist": 2,
+          "duelist": 0
+        }
+      },
+      "seconds": 0.215
+    },
+    "same_seed_three_opening_branches": {
+      "status": "PASS",
+      "evidence": {
+        "same_start": "a294251e90c21a79c3de7e919072aa29a7f8b130ae959e9b2545834a178826fb",
+        "distinct_simulation_hashes": 3
+      },
+      "seconds": 0.0
+    },
+    "courier_restart_reward_once_or_abandon": {
+      "status": "PASS",
+      "evidence": {
+        "from": 1,
+        "to": 6,
+        "patron": 2,
+        "refused_wrong_place_and_duplicate": [
+          "FAVOR_WRONG_REGION",
+          "NO_FAVOR"
+        ],
+        "success_tick": 6,
+        "abandon_tick": 2,
+        "missed_deadline_tick": 169,
+        "too_late_reason": "NO_FAVOR"
+      },
+      "seconds": 0.45
+    },
+    "world_acts_without_player": {
+      "status": "PASS",
+      "evidence": {
+        "time_elapsed_hours": 720,
+        "market_before": {
+          "npcUsed": 0,
+          "npcGathered": 0,
+          "npcBrewed": 0,
+          "unmet": 0
+        },
+        "market_after": {
+          "npcUsed": 0,
+          "npcGathered": 2,
+          "npcBrewed": 1,
+          "unmet": 0
+        },
+        "events_visible": 1
+      },
+      "seconds": 0.056
+    },
+    "authentic_aged_M5_future_is_live_and_auditable": {
+      "status": "PASS",
+      "evidence": {
+        "old_tick": 1081,
+        "future_tick": 1801,
+        "future_public_market": {
+          "npcGathered": 10,
+          "npcBrewed": 7,
+          "npcUsed": 7,
+          "unmet": 9
+        },
+        "audit": "{\"hash\":\"cef110a265f4f4a93ebe7e13b7a7b5da875b265dcb0f9082afde63c35f8bca4a\",\"journalEntries\":3,\"match\":true,\"tick\":1801}"
+      },
+      "seconds": 0.319
+    },
+    "three_mixed_journeys_336_actions": {
+      "status": "PASS",
+      "evidence": [
+        {
+          "seed": 101,
+          "issued": 112,
+          "committed_by_action": {
+            "Trade": 15,
+            "Interact": 9,
+            "Cultivate": 9,
+            "Move": 22,
+            "Advance": 6,
+            "Challenge": 5,
+            "CombatTurn": 18,
+            "Work": 8,
+            "TakeElixir": 1,
+            "Commission": 1,
+            "Gather": 3,
+            "Brew": 2,
+            "Abandon": 1,
+            "Rest": 4
+          },
+          "refusals": {
+            "NO_STOCK": 4,
+            "FAVOR_HERBS": 4
+          },
+          "end_tick": 558,
+          "checkpoints": [
+            "33e2fa722c0b5f9cdb944f283daa3eae3754d6b01f94647c3142dde40736828f",
+            "500c9a8d0f5811fb0d58cddafd3eaefede538b08a9bfbd69863d354e3b315fbc"
+          ]
+        },
+        {
+          "seed": 211,
+          "issued": 112,
+          "committed_by_action": {
+            "Trade": 14,
+            "Move": 23,
+            "Challenge": 7,
+            "CombatTurn": 14,
+            "Interact": 7,
+            "TakeElixir": 3,
+            "Rest": 6,
+            "Cultivate": 10,
+            "Work": 6,
+            "Advance": 9,
+            "Gather": 2,
+            "Commission": 1,
+            "Brew": 1,
+            "Abandon": 1
+          },
+          "refusals": {
+            "FAVOR_HERBS": 7,
+            "NO_STOCK": 1
+          },
+          "end_tick": 621,
+          "checkpoints": [
+            "a7210cc1f861c885ced1717f1a92b53063ade5e1588f4c532526279da6ddd419",
+            "138d4ca024068e04aaaf46ddc8e76b0cf328cd52a6b5f937dffa116a4add4798"
+          ]
+        },
+        {
+          "seed": 503,
+          "issued": 112,
+          "committed_by_action": {
+            "Rest": 12,
+            "Move": 15,
+            "Cultivate": 7,
+            "Advance": 7,
+            "Challenge": 6,
+            "CombatTurn": 18,
+            "Interact": 5,
+            "Work": 8,
+            "Gather": 5,
+            "Brew": 3,
+            "Trade": 13,
+            "TakeElixir": 1,
+            "Commission": 5,
+            "Abandon": 4
+          },
+          "refusals": {
+            "FAVOR_HERBS": 2,
+            "NO_STOCK": 1
+          },
+          "end_tick": 591,
+          "checkpoints": [
+            "76bc079527eaf66559c16341de0edb8203fa3f67e1c1a5c442b26c07877e33ad",
+            "c2e64878072943906837efbc565d39df62f8d13563da12943de07140cbc19075"
+          ]
+        }
+      ],
+      "seconds": 7.661
+    },
+    "one_character_can_finish_all_three_guides": {
+      "status": "PASS",
+      "evidence": {
+        "one_character": "同源散人",
+        "tick": 81,
+        "completed": [
+          "pilgrim",
+          "herbalist",
+          "duelist"
+        ],
+        "wins": 2,
+        "bouts": 2,
+        "physical_brews": 2,
+        "timeline": [
+          [
+            1,
+            "Commission"
+          ],
+          [
+            5,
+            "Move"
+          ],
+          [
+            6,
+            "Deliver"
+          ],
+          [
+            30,
+            "Cultivate"
+          ],
+          [
+            34,
+            "Move"
+          ],
+          [
+            36,
+            "Brew"
+          ],
+          [
+            37,
+            "Trade"
+          ],
+          [
+            38,
+            "Trade"
+          ],
+          [
+            40,
+            "Brew"
+          ],
+          [
+            41,
+            "Trade"
+          ],
+          [
+            42,
+            "Interact"
+          ],
+          [
+            42,
+            "Challenge"
+          ],
+          [
+            43,
+            "CombatTurn"
+          ],
+          [
+            44,
+            "CombatTurn"
+          ],
+          [
+            45,
+            "CombatTurn"
+          ],
+          [
+            46,
+            "CombatTurn"
+          ],
+          [
+            47,
+            "CombatTurn"
+          ],
+          [
+            48,
+            "CombatTurn"
+          ],
+          [
+            49,
+            "CombatTurn"
+          ],
+          [
+            50,
+            "CombatTurn"
+          ],
+          [
+            74,
+            "Rest"
+          ],
+          [
+            74,
+            "Challenge"
+          ],
+          [
+            75,
+            "CombatTurn"
+          ],
+          [
+            76,
+            "CombatTurn"
+          ],
+          [
+            77,
+            "CombatTurn"
+          ],
+          [
+            78,
+            "CombatTurn"
+          ],
+          [
+            79,
+            "CombatTurn"
+          ],
+          [
+            80,
+            "CombatTurn"
+          ],
+          [
+            81,
+            "CombatTurn"
+          ]
+        ]
+      },
+      "seconds": 0.912
+    }
+  }
+}

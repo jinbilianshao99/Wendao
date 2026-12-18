@@ -1,0 +1,4 @@
+7: 8651 h, stalls=24 buy=75 gather=84 brew=79 sales=79 travels=102 rejects=36 npcHerbs=993 npcBrew=487 served=521 unmet=174 cash=231
+101: 8646 h, stalls=19 buy=81 gather=56 brew=68 sales=66 travels=120 rejects=73 npcHerbs=616 npcBrew=273 served=303 unmet=64 cash=59
+197: 8646 h, stalls=25 buy=87 gather=68 brew=76 sales=63 travels=106 rejects=45 npcHerbs=1098 npcBrew=527 served=564 unmet=252 cash=78
+2027: 8645 h, stalls=16 buy=69 gather=89 brew=74 sales=68 travels=92 rejects=20 npcHerbs=722 npcBrew=341 served=386 unmet=216 cash=212

@@ -1,0 +1,6 @@
+PASS: open 寻境 without mutating world
+PASS: keyboard Tab/Enter surveys real finite site 灵脉石龛
+PASS: real coordinate selection RuinStudy changed actor and exhausted site
+PASS: verified trusted input
+PASS: reload preserves reward, cost and exclusion
+QA09_UI_OK {"mode":"study","checks":["open 寻境 without mutating world","keyboard Tab/Enter surveys real finite site 灵脉石龛","real coordinate selection RuinStudy changed actor and exhausted site","verified trusted input","reload preserves reward, cost and exclusion"],"evidence":{"trusted":["新建旅程","寻境","踏勘此地","参悟残纹"],"site":{"capacity":1,"harvestGain":2,"id":4,"name":"灵脉石龛","outcome":"","remaining":1,"studyGain":30},"history":[{"id":2,"parent":0,"region":1,"text":"你沿地势踏勘灵脉石龛，找到两株同根晨露草：参悟则耗其气，采收则断其纹。","tick":0},{"id":9,"parent":2,"region":1,"text":"你依照根纹调息，修为增加30；纹光随即散尽。","tick":2}],"outcome":"你已参悟根纹。"}}

@@ -1,0 +1,186 @@
+{
+  "utc": "2026-12-17T15:00:47.466866+00:00",
+  "worker_sha256": "773492ff80a16472593ee49b6173627636be8f61682007de2621d05ffb58ccb2",
+  "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "logical_cpus_visible": 9,
+  "years": 100,
+  "seeds": [
+    101,
+    211,
+    307,
+    401,
+    503,
+    601,
+    701,
+    809,
+    907,
+    1009
+  ],
+  "runs_per_seed": 3,
+  "warmup_requested": true,
+  "paired_yearly_rows_checked": 2000,
+  "results": {
+    "101": {
+      "runs_completed": 3,
+      "median_wall_s": 32.210751,
+      "max_sampled_rss_kib": 9720,
+      "end_alive": 1178,
+      "end_hash": "fc2bede904e529e191e791c931a9c8cbe803505e95360fb42f2e30c43b13fdcd",
+      "population_band_200_2000": true,
+      "max_10y_hwm_growth_after_y10_pct": 12.178
+    },
+    "211": {
+      "runs_completed": 3,
+      "median_wall_s": 28.687028,
+      "max_sampled_rss_kib": 9468,
+      "end_alive": 1094,
+      "end_hash": "b6ac986d16e0a9dac9bc52836068214d24a7bc66fdb32bcb2577bd5a701e8dbd",
+      "population_band_200_2000": true,
+      "max_10y_hwm_growth_after_y10_pct": 9.72
+    },
+    "307": {
+      "runs_completed": 3,
+      "median_wall_s": 37.521163,
+      "max_sampled_rss_kib": 9816,
+      "end_alive": 1193,
+      "end_hash": "6270fc4886484218852d2e068f4373c169303fe62c2f7785ffde0f6a6d403de4",
+      "population_band_200_2000": true,
+      "max_10y_hwm_growth_after_y10_pct": 10.808
+    },
+    "401": {
+      "runs_completed": 3,
+      "median_wall_s": 29.238427,
+      "max_sampled_rss_kib": 9872,
+      "end_alive": 1177,
+      "end_hash": "1b68d580b45336f0249e9558c9ba3374b6791c8ec512b97b8356595b1a02c497",
+      "population_band_200_2000": true,
+      "max_10y_hwm_growth_after_y10_pct": 11.536
+    },
+    "503": {
+      "runs_completed": 3,
+      "median_wall_s": 37.895579,
+      "max_sampled_rss_kib": 9824,
+      "end_alive": 1190,
+      "end_hash": "35bee225a7df8aacb794d27a824f5f0223fbb6130143502c205cfa7dc11f289e",
+      "population_band_200_2000": true,
+      "max_10y_hwm_growth_after_y10_pct": 11.817
+    },
+    "601": {
+      "runs_completed": 3,
+      "median_wall_s": 26.049526,
+      "max_sampled_rss_kib": 9840,
+      "end_alive": 1215,
+      "end_hash": "63a73fce8f825737b61ff4c714107f0a3f9f66d65e16e26c141bb852c4badc8e",
+      "population_band_200_2000": true,
+      "max_10y_hwm_growth_after_y10_pct": 12.807
+    },
+    "701": {
+      "runs_completed": 3,
+      "median_wall_s": 30.272679,
+      "max_sampled_rss_kib": 9784,
+      "end_alive": 1151,
+      "end_hash": "f7c7692ca9847d315ec2b1d613159043af4b7eb67d9f98c8d1367cda4ca39e3e",
+      "population_band_200_2000": true,
+      "max_10y_hwm_growth_after_y10_pct": 12.485
+    },
+    "809": {
+      "runs_completed": 3,
+      "median_wall_s": 28.18094,
+      "max_sampled_rss_kib": 9712,
+      "end_alive": 1147,
+      "end_hash": "8bea3855a8231d1d0ea7a965d185d988487d023929ef1ce5828b33e90f8329e4",
+      "population_band_200_2000": true,
+      "max_10y_hwm_growth_after_y10_pct": 11.001
+    },
+    "907": {
+      "runs_completed": 3,
+      "median_wall_s": 25.509549,
+      "max_sampled_rss_kib": 9696,
+      "end_alive": 1150,
+      "end_hash": "688ee1397759476ee417444cf1bbd541b5db1ffe4062c56ed57c3af9a515eccd",
+      "population_band_200_2000": true,
+      "max_10y_hwm_growth_after_y10_pct": 12.17
+    },
+    "1009": {
+      "runs_completed": 3,
+      "median_wall_s": 20.442672,
+      "max_sampled_rss_kib": 9844,
+      "end_alive": 1194,
+      "end_hash": "f775e3729acddb0e2db7ea120177f36a877c7f457780aeb047cade31dcfdd634",
+      "population_band_200_2000": true,
+      "max_10y_hwm_growth_after_y10_pct": 10.687
+    }
+  },
+  "method": "single worker per run, /proc VmHWM poll 15ms; child CPU delta, monotonic wall. Annual memory timestamps depend on stdout flushing.",
+  "not_covered": [
+    "reference hardware",
+    "full-detail vs LOD",
+    "actual players and 1080p frame timing",
+    "internal inventories/causal ledger and per-actor alternative-action history absent from public counters"
+  ],
+  "quality_signals": {
+    "101": {
+      "decades_recorded": 10,
+      "min_decade_diversity_pct": 98.216,
+      "max_decade_failed_noalt_pct_proxy": 0.0,
+      "ever_missed_at_least_one_ration_at_endpoint_not_30d_control": 0
+    },
+    "211": {
+      "decades_recorded": 10,
+      "min_decade_diversity_pct": 98.117,
+      "max_decade_failed_noalt_pct_proxy": 0.0,
+      "ever_missed_at_least_one_ration_at_endpoint_not_30d_control": 0
+    },
+    "307": {
+      "decades_recorded": 10,
+      "min_decade_diversity_pct": 98.222,
+      "max_decade_failed_noalt_pct_proxy": 0.0,
+      "ever_missed_at_least_one_ration_at_endpoint_not_30d_control": 0
+    },
+    "401": {
+      "decades_recorded": 10,
+      "min_decade_diversity_pct": 98.218,
+      "max_decade_failed_noalt_pct_proxy": 0.0,
+      "ever_missed_at_least_one_ration_at_endpoint_not_30d_control": 0
+    },
+    "503": {
+      "decades_recorded": 10,
+      "min_decade_diversity_pct": 98.431,
+      "max_decade_failed_noalt_pct_proxy": 0.0,
+      "ever_missed_at_least_one_ration_at_endpoint_not_30d_control": 0
+    },
+    "601": {
+      "decades_recorded": 10,
+      "min_decade_diversity_pct": 98.22,
+      "max_decade_failed_noalt_pct_proxy": 0.0,
+      "ever_missed_at_least_one_ration_at_endpoint_not_30d_control": 0
+    },
+    "701": {
+      "decades_recorded": 10,
+      "min_decade_diversity_pct": 98.33,
+      "max_decade_failed_noalt_pct_proxy": 0.0,
+      "ever_missed_at_least_one_ration_at_endpoint_not_30d_control": 0
+    },
+    "809": {
+      "decades_recorded": 10,
+      "min_decade_diversity_pct": 98.439,
+      "max_decade_failed_noalt_pct_proxy": 0.0,
+      "ever_missed_at_least_one_ration_at_endpoint_not_30d_control": 0
+    },
+    "907": {
+      "decades_recorded": 10,
+      "min_decade_diversity_pct": 98.332,
+      "max_decade_failed_noalt_pct_proxy": 0.0,
+      "ever_missed_at_least_one_ration_at_endpoint_not_30d_control": 0
+    },
+    "1009": {
+      "decades_recorded": 10,
+      "min_decade_diversity_pct": 98.431,
+      "max_decade_failed_noalt_pct_proxy": 0.0,
+      "ever_missed_at_least_one_ration_at_endpoint_not_30d_control": 0
+    }
+  },
+  "seeds_within_population_band": 10,
+  "execution": "PASS (observable protocol checks; see not_covered, quality counters and gates separately)"
+}

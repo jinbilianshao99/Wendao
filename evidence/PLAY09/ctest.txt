@@ -1,0 +1,126 @@
+Internal ctest changing into directory: /workspace/scratch/83337d16e8ac/wendao-v090/build
+Test project /workspace/scratch/83337d16e8ac/wendao-v090/build
+      Start  1: kernel.K1 PCG32 official 42-54 golden words
+      Start  2: kernel.K1 range bounded and resumable state
+      Start  3: kernel.K1 SHA-256 known padding boundaries
+ 1/60 Test  #1: kernel.K1 PCG32 official 42-54 golden words .......................................................................   Passed    0.00 sec
+      Start  4: kernel.K1 entity IDs fixed and content order irrelevant
+ 2/60 Test  #2: kernel.K1 range bounded and resumable state .......................................................................   Passed    0.00 sec
+      Start  5: kernel.K1 bad genesis including monetary overflow refused
+ 3/60 Test  #4: kernel.K1 entity IDs fixed and content order irrelevant ...........................................................   Passed    0.00 sec
+      Start  6: kernel.T01 72h silent vs one hundred reads and pauses
+ 4/60 Test  #5: kernel.K1 bad genesis including monetary overflow refused .........................................................   Passed    0.00 sec
+      Start  7: kernel.T01 paused clock does not consume a command
+ 5/60 Test  #6: kernel.T01 72h silent vs one hundred reads and pauses .............................................................   Passed    0.00 sec
+      Start  8: kernel.T02 insufficient balance is a no-effect command
+ 6/60 Test  #3: kernel.K1 SHA-256 known padding boundaries ........................................................................   Passed    0.01 sec
+ 7/60 Test  #7: kernel.T01 paused clock does not consume a command ................................................................   Passed    0.00 sec
+      Start  9: kernel.T02 death outranks completion and new action at same boundary
+      Start 10: kernel.K2 pending pay reserved and then settles once
+ 8/60 Test  #8: kernel.T02 insufficient balance is a no-effect command ............................................................   Passed    0.01 sec
+ 9/60 Test  #9: kernel.T02 death outranks completion and new action at same boundary ..............................................   Passed    0.00 sec
+      Start 11: kernel.K2 cancelled payment releases the living sender
+      Start 12: kernel.K2 rejected request cannot poison future valid commands
+10/60 Test #11: kernel.K2 cancelled payment releases the living sender ............................................................   Passed    0.01 sec
+11/60 Test #12: kernel.K2 rejected request cannot poison future valid commands ....................................................   Passed    0.00 sec
+      Start 13: kernel.K2 conflicting command IDs never double execute
+      Start 14: kernel.K2 malformed semantic arguments are no-ops at same boundary
+12/60 Test #10: kernel.K2 pending pay reserved and then settles once ..............................................................   Passed    0.02 sec
+13/60 Test #13: kernel.K2 conflicting command IDs never double execute ............................................................   Passed    0.01 sec
+      Start 15: kernel.K2 different commands from busy actor are rejected
+      Start 16: kernel.K2 independent random streams: second actor cannot perturb first
+14/60 Test #14: kernel.K2 malformed semantic arguments are no-ops at same boundary ................................................   Passed    0.01 sec
+      Start 17: kernel.K2 rejected oversized batch freezes boundary
+15/60 Test #16: kernel.K2 independent random streams: second actor cannot perturb first ...........................................   Passed    0.01 sec
+      Start 18: kernel.K2 mixed multi-seed arrival permutations preserve all authoritative bytes
+16/60 Test #15: kernel.K2 different commands from busy actor are rejected .........................................................   Passed    0.01 sec
+17/60 Test #17: kernel.K2 rejected oversized batch freezes boundary ...............................................................   Passed    0.01 sec
+      Start 19: kernel.K2 exact rejected retry preserves original receipt without poisoning current intents
+      Start 20: slice.T03 10 seeds have legal renewable supplies and undirected accessibility from every region
+18/60 Test #18: kernel.K2 mixed multi-seed arrival permutations preserve all authoritative bytes ..................................   Passed    0.01 sec
+19/60 Test #19: kernel.K2 exact rejected retry preserves original receipt without poisoning current intents .......................   Passed    0.01 sec
+      Start 21: slice.M2 weighted routes equal independent Floyd Warshall across slow and closed terrain
+      Start 22: slice.T04 exactly one last herb allocated by repeatable rotating fair rank, not arrival order
+20/60 Test #21: slice.M2 weighted routes equal independent Floyd Warshall across slow and closed terrain ..........................   Passed    0.01 sec
+      Start 23: slice.T04 finite knowledge and interrupted transit stay at last legal node without time reversal
+21/60 Test #23: slice.T04 finite knowledge and interrupted transit stay at last legal node without time reversal ..................   Passed    0.00 sec
+      Start 24: slice.T04 closure on second leg never returns to origin after first waypoint
+22/60 Test #22: slice.T04 exactly one last herb allocated by repeatable rotating fair rank, not arrival order .....................   Passed    0.02 sec
+      Start 25: slice.M2 regrowth finite resource fixed point remainder, overflow loss and batched equivalence
+23/60 Test #24: slice.T04 closure on second leg never returns to origin after first waypoint ......................................   Passed    0.01 sec
+      Start 26: slice.M5 notebook reveals no remote truths, keeps visits stale, only physical observations update belief
+24/60 Test #25: slice.M2 regrowth finite resource fixed point remainder, overflow loss and batched equivalence ....................   Passed    0.01 sec
+25/60 Test #26: slice.M5 notebook reveals no remote truths, keeps visits stale, only physical observations update belief ..........   Passed    0.01 sec
+      Start 27: slice.M5 direct map and notebook restoration preserves mutated and stale state without replaying days
+      Start 28: slice.M5 malformed and noncanonical map or notebook snapshot gets an atomic refusal
+26/60 Test #20: slice.T03 10 seeds have legal renewable supplies and undirected accessibility from every region ...................   Passed    0.04 sec
+      Start 29: slice.M3 R05 stable six-hour practice is exactly 72q and locks competing actions
+27/60 Test #27: slice.M5 direct map and notebook restoration preserves mutated and stale state without replaying days .............   Passed    0.01 sec
+28/60 Test #28: slice.M5 malformed and noncanonical map or notebook snapshot gets an atomic refusal ...............................   Passed    0.01 sec
+      Start 30: slice.M3 R05 bulk integration equals independent hour by hour integer reference across fatigue knots
+      Start 31: slice.M3 R05 different manuals keep independent remainders and rest has exact boundaries
+29/60 Test #31: slice.M3 R05 different manuals keep independent remainders and rest has exact boundaries ..........................   Passed    0.00 sec
+      Start 32: slice.M3 R05 T05 all four gates and lifespan grants exact for equality, below and above
+30/60 Test #29: slice.M3 R05 stable six-hour practice is exactly 72q and locks competing actions ..................................   Passed    0.01 sec
+      Start 33: slice.M3 R06 NO DRAW and NO mutation on rejected attempts, repeated or conflicting IDs
+31/60 Test #30: slice.M3 R05 bulk integration equals independent hour by hour integer reference across fatigue knots ..............   Passed    0.01 sec
+32/60 Test #32: slice.M3 R05 T05 all four gates and lifespan grants exact for equality, below and above ...........................   Passed    0.01 sec
+      Start 34: slice.M3 R06 failure accounting, injury, cooldown and inclusive recovery hours
+      Start 35: slice.M3 R06 death-first expiration minus one, at expiry, plus one; commitment never refunded
+33/60 Test #33: slice.M3 R06 NO DRAW and NO mutation on rejected attempts, repeated or conflicting IDs ............................   Passed    0.01 sec
+      Start 36: slice.M3 R06 long skip preserves ordering, warning before lifespan expiry, and no lost warnings after promotion
+34/60 Test #34: slice.M3 R06 failure accounting, injury, cooldown and inclusive recovery hours ....................................   Passed    0.01 sec
+35/60 Test #35: slice.M3 R06 death-first expiration minus one, at expiry, plus one; commitment never refunded .....................   Passed    0.01 sec
+      Start 37: slice.M3 SeekTeacher needs a real opportunity; capped assistance, no blocked clock or rerolls
+      Start 38: slice.M3 genesis is deterministic and validates inputs; actor streams independent
+36/60 Test #36: slice.M3 R06 long skip preserves ordering, warning before lifespan expiry, and no lost warnings after promotion ...   Passed    0.01 sec
+37/60 Test #38: slice.M3 genesis is deterministic and validates inputs; actor streams independent .................................   Passed    0.00 sec
+      Start 39: slice.M3 CULT1 restore roundtrip preserves canonical bytes and action state
+      Start 40: slice.M3 CULT1 pending breakthrough roundtrip preserves RNG and exactly-once catalyst
+38/60 Test #37: slice.M3 SeekTeacher needs a real opportunity; capped assistance, no blocked clock or rerolls .....................   Passed    0.02 sec
+39/60 Test #39: slice.M3 CULT1 restore roundtrip preserves canonical bytes and action state .......................................   Passed    0.01 sec
+      Start 41: slice.M3 CULT1 damaged snapshots reject instead of partially restoring
+      Start 42: slice.M3 household eligibility age, lifespan state and exact two-year cooldown
+40/60 Test #40: slice.M3 CULT1 pending breakthrough roundtrip preserves RNG and exactly-once catalyst .............................   Passed    0.01 sec
+41/60 Test #41: slice.M3 CULT1 damaged snapshots reject instead of partially restoring ............................................   Passed    0.00 sec
+      Start 43: slice.M3 family excludes self, direct lineage, half-siblings and breaking an existing pair
+      Start 44: slice.M3 monthly region transaction respects grain source, capacity, idempotency and partition
+42/60 Test #43: slice.M3 family excludes self, direct lineage, half-siblings and breaking an existing pair ........................   Passed    0.00 sec
+      Start 45: slice.M3 month-keyed births have both early opportunities and misses; no fixed child quota
+43/60 Test #42: slice.M3 household eligibility age, lifespan state and exact two-year cooldown ....................................   Passed    0.01 sec
+44/60 Test #44: slice.M3 monthly region transaction respects grain source, capacity, idempotency and partition ....................   Passed    0.00 sec
+      Start 46: cli.blackbox
+      Start 47: cli.frozen
+45/60 Test #45: slice.M3 month-keyed births have both early opportunities and misses; no fixed child quota ........................   Passed    0.01 sec
+      Start 48: agency.scenarios
+46/60 Test #48: agency.scenarios ..................................................................................................   Passed    0.01 sec
+      Start 49: map.fresh-process
+47/60 Test #47: cli.frozen ........................................................................................................   Passed    0.34 sec
+      Start 50: transit.shared-edge
+48/60 Test #50: transit.shared-edge ...............................................................................................   Passed    0.01 sec
+      Start 51: slice.m3-story
+49/60 Test #49: map.fresh-process .................................................................................................   Passed    0.39 sec
+      Start 52: slice.ipc-acceptance
+50/60 Test #46: cli.blackbox ......................................................................................................   Passed    0.47 sec
+      Start 53: save.person-codec
+51/60 Test #51: slice.m3-story ....................................................................................................   Passed    1.15 sec
+      Start 54: play.journey
+52/60 Test #54: play.journey ......................................................................................................   Passed    0.08 sec
+      Start 55: play.combat
+53/60 Test #55: play.combat .......................................................................................................   Passed    0.20 sec
+      Start 56: play.market
+54/60 Test #56: play.market .......................................................................................................   Passed    0.08 sec
+      Start 57: play.freight
+55/60 Test #57: play.freight ......................................................................................................   Passed    0.18 sec
+      Start 58: play.guild
+56/60 Test #58: play.guild ........................................................................................................   Passed    0.63 sec
+      Start 59: play.tales
+57/60 Test #59: play.tales ........................................................................................................   Passed    0.35 sec
+      Start 60: play.ruins
+58/60 Test #60: play.ruins ........................................................................................................   Passed    0.16 sec
+59/60 Test #52: slice.ipc-acceptance ..............................................................................................   Passed    5.01 sec
+60/60 Test #53: save.person-codec .................................................................................................   Passed   12.16 sec
+
+100% tests passed, 0 tests failed out of 60
+
+Total Test time (real) =  12.78 sec

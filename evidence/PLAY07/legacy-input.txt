@@ -1,0 +1,6 @@
+PASS: Entry is visible and cannot be collapsed; unavailable world actions not rendered
+PASS: Trusted mouse clicks at hit-tested screen coordinates: new journey -> gather; tick and inventory increase
+PASS: Native Tab/Enter advances 24 hours; explicit save kept earlier tick
+PASS: Reload retains live worker world and flags unsaved progress
+PASS: Worker crash: no stale action, retry reconnects without silently starting, previous save restores
+POINTER_QA_PASS ["Entry is visible and cannot be collapsed; unavailable world actions not rendered","Trusted mouse clicks at hit-tested screen coordinates: new journey -> gather; tick and inventory increase","Native Tab/Enter advances 24 hours; explicit save kept earlier tick","Reload retains live worker world and flags unsaved progress","Worker crash: no stale action, retry reconnects without silently starting, previous save restores"]

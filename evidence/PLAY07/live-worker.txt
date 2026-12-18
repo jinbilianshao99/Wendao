@@ -1,0 +1,1 @@
+{"passed":true,"steps":["NewGame@0","Gather@1","Interact@2","Cultivate@4","Rest@5","Move@9","Save@9","Advance@33","Load@9","Load@9","Load@9","Advance@12","Work@36","Cultivate@38","Learn@44","Save@44","Load@9"],"saved":{"tick":9,"region":6,"name":"青禾","herbs":1,"progress":10,"fatigue":0},"disconnect":"write blocked until explicit load","sqlite":true}

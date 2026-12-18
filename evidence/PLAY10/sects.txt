@@ -1,0 +1,2 @@
+seed101 month duties=13 lessons=9
+49 sect checks passed

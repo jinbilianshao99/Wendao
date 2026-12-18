@@ -1,0 +1,13 @@
+{
+  "electron": "45.8.1",
+  "viewport": "1366x768",
+  "start_seed": 101,
+  "final_tick": 18,
+  "final_hash": "fc1f5398dad3721e783fb3e005160b86c88f4cea9d100bc7bf9f9b4cd0d5f3b9",
+  "checks": [
+    "真实 renderer 连接独立 C++ worker；node 未暴露",
+    "药市真实控件：买二草、炼丹、售丹，逐份核对前后余额及行囊",
+    "论剑真实控件：挑战、出手并结算，无强制致死",
+    "行旅真实控件：选择邻区、移动、修炼；地图/角色更新"
+  ]
+}

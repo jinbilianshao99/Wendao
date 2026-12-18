@@ -1,0 +1,23 @@
+Randomness seeded to: 101
+0.000 s: K1 PCG32 official 42-54 golden words
+0.000 s: K1 range bounded and resumable state
+0.008 s: K1 SHA-256 known padding boundaries
+0.000 s: K1 entity IDs fixed and content order irrelevant
+0.000 s: K1 bad genesis including monetary overflow refused
+0.001 s: T01 72h silent vs one hundred reads and pauses
+0.000 s: T01 paused clock does not consume a command
+0.000 s: T02 insufficient balance is a no-effect command
+0.000 s: T02 death outranks completion and new action at same boundary
+0.000 s: K2 pending pay reserved and then settles once
+0.000 s: K2 cancelled payment releases the living sender
+0.000 s: K2 rejected request cannot poison future valid commands
+0.000 s: K2 conflicting command IDs never double execute
+0.000 s: K2 malformed semantic arguments are no-ops at same boundary
+0.000 s: K2 different commands from busy actor are rejected
+0.000 s: K2 independent random streams: second actor cannot perturb first
+0.000 s: K2 rejected oversized batch freezes boundary
+0.004 s: K2 mixed multi-seed arrival permutations preserve all authoritative bytes
+0.000 s: K2 exact rejected retry preserves original receipt without poisoning current intents
+===============================================================================
+All tests passed (1918 assertions in 19 test cases)
+

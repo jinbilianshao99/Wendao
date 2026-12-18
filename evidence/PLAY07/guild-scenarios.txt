@@ -1,0 +1,2 @@
+seed=101 day=28 members=4 NPC donated=16 NPC claimed=4 stock=12 steward=777
+54 guild checks passed

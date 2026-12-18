@@ -1,0 +1,16 @@
+PASS: Original fresh launch: world action visible yet disabled before explicit New Game
+PASS: Trusted mouse clicks at hit-tested screen coordinates: new journey -> gather; tick and inventory increase
+POINTER_QA_PASS ["Original fresh launch: world action visible yet disabled before explicit New Game","Trusted mouse clicks at hit-tested screen coordinates: new journey -> gather; tick and inventory increase"]
+ℹ tests 10
+ℹ pass 10
+ℹ fail 0
+MARKET_OK purchase→brew paid 4; desktop 1920×1080 + laptop 1280×720, no horizontal overflow
+COMBAT_OK guard→yield; forecast from worker, terminal state observed
+COURIER_TOUCH_OK accepted from 谢修士2→region 6; 720×600 keyboard to map, no overflow
+PLAY_UI_OK Electron 45.8.1
+PASS: Entry is visible and cannot be collapsed; unavailable world actions not rendered
+PASS: Trusted mouse clicks at hit-tested screen coordinates: new journey -> gather; tick and inventory increase
+PASS: Native Tab/Enter advances 24 hours; explicit save kept earlier tick
+PASS: Reload retains live worker world and flags unsaved progress
+PASS: Worker crash: no stale action, retry reconnects without silently starting, previous save restores
+POINTER_QA_PASS ["Entry is visible and cannot be collapsed; unavailable world actions not rendered","Trusted mouse clicks at hit-tested screen coordinates: new journey -> gather; tick and inventory increase","Native Tab/Enter advances 24 hours; explicit save kept earlier tick","Reload retains live worker world and flags unsaved progress","Worker crash: no stale action, retry reconnects without silently starting, previous save restores"]

@@ -1,0 +1,16 @@
+Command: python3 evidence/verify_design.py
+Environment: Dot cloud / Python 3.12.16
+Exit: 0
+PASS input SHA-256
+PASS input ZIP CRC; 38 entries
+PASS 33 unchanged DevKit files byte-equal
+PASS 24 unique requirements ⇄ 24 planned scenarios
+PASS 81 Markdown file links resolve
+PASS 10 system specifications
+PASS content identities, recipe references, routes
+PASS 7 ordered causal events; per-asset ledger, sources/sinks and expected balances
+PASS practice and breakthrough examples
+PASS NPC choice worked example
+PASS IPC fixture refers to known trade event
+PASS implementation and gameplay not marked passed
+M0 STATIC ONLY; engine, benchmark, persistence, cross-platform runs and playtest: NOT RUN

@@ -1,0 +1,48 @@
+Test project <cloud-root>/ascension-m1-20261217/project/build/release
+      Start  1: kernel.K1 PCG32 official 42-54 golden words
+ 1/21 Test  #1: kernel.K1 PCG32 official 42-54 golden words ...................................................   Passed    0.00 sec
+      Start  2: kernel.K1 range bounded and resumable state
+ 2/21 Test  #2: kernel.K1 range bounded and resumable state ...................................................   Passed    0.00 sec
+      Start  3: kernel.K1 SHA-256 known padding boundaries
+ 3/21 Test  #3: kernel.K1 SHA-256 known padding boundaries ....................................................   Passed    0.01 sec
+      Start  4: kernel.K1 entity IDs fixed and content order irrelevant
+ 4/21 Test  #4: kernel.K1 entity IDs fixed and content order irrelevant .......................................   Passed    0.00 sec
+      Start  5: kernel.K1 bad genesis including monetary overflow refused
+ 5/21 Test  #5: kernel.K1 bad genesis including monetary overflow refused .....................................   Passed    0.00 sec
+      Start  6: kernel.T01 72h silent vs one hundred reads and pauses
+ 6/21 Test  #6: kernel.T01 72h silent vs one hundred reads and pauses .........................................   Passed    0.00 sec
+      Start  7: kernel.T01 paused clock does not consume a command
+ 7/21 Test  #7: kernel.T01 paused clock does not consume a command ............................................   Passed    0.00 sec
+      Start  8: kernel.T02 insufficient balance is a no-effect command
+ 8/21 Test  #8: kernel.T02 insufficient balance is a no-effect command ........................................   Passed    0.01 sec
+      Start  9: kernel.T02 death outranks completion and new action at same boundary
+ 9/21 Test  #9: kernel.T02 death outranks completion and new action at same boundary ..........................   Passed    0.00 sec
+      Start 10: kernel.K2 pending pay reserved and then settles once
+10/21 Test #10: kernel.K2 pending pay reserved and then settles once ..........................................   Passed    0.01 sec
+      Start 11: kernel.K2 cancelled payment releases the living sender
+11/21 Test #11: kernel.K2 cancelled payment releases the living sender ........................................   Passed    0.01 sec
+      Start 12: kernel.K2 rejected request cannot poison future valid commands
+12/21 Test #12: kernel.K2 rejected request cannot poison future valid commands ................................   Passed    0.07 sec
+      Start 13: kernel.K2 conflicting command IDs never double execute
+13/21 Test #13: kernel.K2 conflicting command IDs never double execute ........................................   Passed    0.01 sec
+      Start 14: kernel.K2 malformed semantic arguments are no-ops at same boundary
+14/21 Test #14: kernel.K2 malformed semantic arguments are no-ops at same boundary ............................   Passed    0.00 sec
+      Start 15: kernel.K2 different commands from busy actor are rejected
+15/21 Test #15: kernel.K2 different commands from busy actor are rejected .....................................   Passed    0.00 sec
+      Start 16: kernel.K2 independent random streams: second actor cannot perturb first
+16/21 Test #16: kernel.K2 independent random streams: second actor cannot perturb first .......................   Passed    0.00 sec
+      Start 17: kernel.K2 rejected oversized batch freezes boundary
+17/21 Test #17: kernel.K2 rejected oversized batch freezes boundary ...........................................   Passed    0.00 sec
+      Start 18: kernel.K2 mixed multi-seed arrival permutations preserve all authoritative bytes
+18/21 Test #18: kernel.K2 mixed multi-seed arrival permutations preserve all authoritative bytes ..............   Passed    0.01 sec
+      Start 19: kernel.K2 exact rejected retry preserves original receipt without poisoning current intents
+19/21 Test #19: kernel.K2 exact rejected retry preserves original receipt without poisoning current intents ...   Passed    0.00 sec
+      Start 20: cli.blackbox
+20/21 Test #20: cli.blackbox ..................................................................................   Passed    0.19 sec
+      Start 21: cli.frozen
+21/21 Test #21: cli.frozen ....................................................................................   Passed    0.16 sec
+
+100% tests passed, 0 tests failed out of 21
+
+Total Test time (real) =   0.52 sec
+exit 0

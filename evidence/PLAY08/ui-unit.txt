@@ -1,0 +1,33 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> wendao-cangsheng-desktop@0.8.0 pretest
+> node desktop/build.cjs
+
+
+> wendao-cangsheng-desktop@0.8.0 test
+> node --test tests/*.test.cjs
+
+✔ trust only the exact local document; permit anchors and safely encode special paths (3.981528ms)
+✔ query reflects worker-session lifecycle; reject/reload do not discard or invent progress (669.567724ms)
+✔ absent worker gives an actionable startup reason, not an unhandled event (16.488525ms)
+✔ freight: quoted cards → checked command → limited-information destination and manual movement → fresh waybill (589.607073ms)
+✔ guild: no auto-enrolment, fresh rejection never changes membership or replays action (321.551067ms)
+✔ play06: only the bounded combat, medicine and letter vocabulary reaches the worker (22.531323ms)
+✔ play07: no UI-supplied reward, route, vote or inventory (1.123456ms)
+✔ UTF-8 byte frames: one byte at a time and concatenated (10.043621ms)
+✔ bounded messages reject invalid size/encoding and non-objects (43.73081ms)
+✔ preload action boundary: valid set and limits (2.285142ms)
+✔ UI cannot submit files, arbitrary verbs, malformed ticks or unbounded actions (0.672708ms)
+✔ 闻踪: navigation never sends commands; seek and guide use actual case IDs, disable with reason, handle stale without changing state (602.396721ms)
+✔ 手记: follows only visible ancestor IDs, reports missing link and filters independent entries (280.023587ms)
+✔ Tale commands accept positive safe case IDs only; cannot submit rewards or witnesses (2.532097ms)
+✔ without desktop bridge the UI explains offline and never silently fabricates a world (505.163662ms)
+✔ observer UI with a synthetic read-only fixture hides third-party unknown facts and handles disconnect; not an actual worker test (218.335098ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2882.455977

@@ -1,0 +1,11 @@
+VIEWPORT 720x600
+WINDOW_OK
+KEYBOARD_OK map→neighbor→move→journal→save+confirm→reduced-motion
+MAP_MODE 交互星图 · Canvas 2D · 非比例尺
+GUI_OK Electron 45.8.1; sandboxed renderer→C++ worker→SQLite: new/gather/practice/move/journal/save/advance/load verified.
+
+VIEWPORT 1920x1080
+WINDOW_OK
+KEYBOARD_OK map→neighbor→move→journal→save+confirm→reduced-motion
+MAP_MODE 交互星图 · Canvas 2D · 非比例尺
+GUI_OK Electron 45.8.1; sandboxed renderer→C++ worker→SQLite: new/gather/practice/move/journal/save/advance/load verified.

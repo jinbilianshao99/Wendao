@@ -1,0 +1,67 @@
+{
+  "fixtureVersion": 1,
+  "records": [
+    {
+      "kind": "Hello",
+      "major": 1,
+      "minor": 0,
+      "capabilities": [
+        "snapshot",
+        "delta",
+        "command"
+      ],
+      "contentId": "content.demo.1"
+    },
+    {
+      "kind": "HelloAck",
+      "selected": "1.0",
+      "world": "1",
+      "nextTick": 2
+    },
+    {
+      "kind": "Command",
+      "requestId": "r100",
+      "clientId": "player1",
+      "seq": 1,
+      "expectedTick": 2,
+      "action": "BuyShipment",
+      "actorId": "20",
+      "payload": {
+        "item": "item.dawn_grass",
+        "qty": 4,
+        "lockedPrice": 3
+      }
+    },
+    {
+      "kind": "Receipt",
+      "requestId": "r100",
+      "status": "accepted"
+    },
+    {
+      "kind": "Result",
+      "requestId": "r100",
+      "status": "committed",
+      "tx": "42",
+      "eventIds": [
+        "3"
+      ]
+    },
+    {
+      "kind": "Delta",
+      "from": 2,
+      "to": 3,
+      "rev": "3",
+      "changed": [
+        "inventory:20"
+      ]
+    },
+    {
+      "kind": "Receipt",
+      "requestId": "r101",
+      "status": "rejected",
+      "reason": "STALE_TICK",
+      "latestTick": 3,
+      "solution": "refresh_snapshot"
+    }
+  ]
+}

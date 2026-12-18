@@ -1,0 +1,21 @@
+✔ trust only the exact local document; permit anchors and safely encode special paths (2.565741ms)
+✔ query reflects worker-session lifecycle; reject/reload do not discard or invent progress (212.205094ms)
+✔ absent worker gives an actionable startup reason, not an unhandled event (8.469539ms)
+✔ freight: quoted cards → checked command → limited-information destination and manual movement → fresh waybill (414.011209ms)
+✔ guild: no auto-enrolment, fresh rejection never changes membership or replays action (192.736281ms)
+✔ play06: only the bounded combat, medicine and letter vocabulary reaches the worker (3.259665ms)
+✔ play07: no UI-supplied reward, route, vote or inventory (0.983905ms)
+✔ UTF-8 byte frames: one byte at a time and concatenated (5.679977ms)
+✔ bounded messages reject invalid size/encoding and non-objects (13.549263ms)
+✔ preload action boundary: valid set and limits (1.623534ms)
+✔ UI cannot submit files, arbitrary verbs, malformed ticks or unbounded actions (0.282604ms)
+✔ without desktop bridge the UI explains offline and never silently fabricates a world (226.828011ms)
+✔ observer UI with a synthetic read-only fixture hides third-party unknown facts and handles disconnect; not an actual worker test (206.409659ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1252.165825

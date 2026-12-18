@@ -1,0 +1,3 @@
+seed=101 petitioner=54 guide 0->1 herb; trust=8
+unattended seed=101 history=[{"id":147,"parent":0,"region":1,"text":"程修士54备修时清点行囊，缺一株晨露草作药引，于是在本地求助。","tick":24},{"id":331,"parent":147,"region":1,"text":"沈修士777带程修士54寻到本地药圃；求助人亲手采到一株药引。","tick":48}]
+40 tale checks passed

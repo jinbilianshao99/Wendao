@@ -1,0 +1,349 @@
+{
+  "legacy-migration": {
+    "pass": true,
+    "evidence": [
+      {
+        "slot": "marketfavor",
+        "old_tick": 31,
+        "old_sha": "4c2655a01338366e78bbae5305687c32f798d7be693ea9fa1d01192747009815",
+        "fields": 13,
+        "new_tick": 36,
+        "new_hash": "843ab5c8a130904191e8d22a7abfba6c0a2e2db1307f7e7f895063e020868ad5"
+      },
+      {
+        "slot": "activecombat",
+        "old_tick": 31,
+        "old_sha": "a9620965960c12fa1dbb2b0948f4b90c66b99d525c716a9570685338ba55ae81",
+        "fields": 13,
+        "new_tick": 32,
+        "new_hash": "deaedf70234862073f1bd7462052b78d9f3bab7723db4938ba02f64a55538356"
+      },
+      {
+        "slot": "m5wanderer",
+        "old_tick": 64,
+        "old_sha": "df700429d9c0a1f9164d4a2d5bc76229e4e2ab7990c5991ef73be018dc89b7e0",
+        "fields": 9,
+        "new_tick": 65,
+        "new_hash": "b15310d82b05c513a56a08cea808592e102cb0e0a70191f05d09e9ea8178cc01"
+      }
+    ],
+    "seconds": 1.047
+  },
+  "freight": {
+    "pass": true,
+    "evidence": {
+      "route": [
+        1,
+        6
+      ],
+      "cargo": {
+        "deadline": 168,
+        "fee": 2,
+        "from": 1,
+        "hours": 4,
+        "item": "sand",
+        "label": "灵砂",
+        "price": 6,
+        "quantity": 2,
+        "to": 6
+      },
+      "escrow_audit": {
+        "station_cash": 56,
+        "escrow": 8,
+        "paid_fees": 0,
+        "station_sand": 0,
+        "produced_sand": 0,
+        "crafted_tools": 0,
+        "tools_used": 0
+      },
+      "delivered_audit": {
+        "station_cash": 62,
+        "escrow": 0,
+        "paid_fees": 2,
+        "station_sand": 2,
+        "produced_sand": 0,
+        "crafted_tools": 0,
+        "tools_used": 0
+      },
+      "net_coins": 2,
+      "rejections": [
+        "FREIGHT_NO_CONTRACT",
+        "FREIGHT_WRONG_DEST",
+        "FREIGHT_NOT_READY",
+        "FREIGHT_NO_CONTRACT"
+      ]
+    },
+    "seconds": 0.33
+  },
+  "craft": {
+    "pass": true,
+    "evidence": {
+      "wait_days": 1,
+      "sand_before": 2,
+      "charges_made": 3,
+      "charges_after": 2,
+      "herbs_before": 0,
+      "herbs_after": 2
+    },
+    "seconds": 0.284
+  },
+  "guild": {
+    "pass": true,
+    "evidence": {
+      "donate_delta": 1,
+      "claim_delta": -1,
+      "cooldown": 171,
+      "remote_region": 6,
+      "rejects": [
+        "GUILD_NOT_MEMBER",
+        "GUILD_ALREADY",
+        "GUILD_NOT_IN_NEED",
+        "GUILD_AWAY",
+        "GUILD_COOLDOWN"
+      ]
+    },
+    "seconds": 0.306
+  },
+  "expiry": {
+    "pass": true,
+    "evidence": {
+      "deadline": 168,
+      "tick": 169,
+      "reject": "FREIGHT_NO_CONTRACT",
+      "cancelled": 1,
+      "fee": 0
+    },
+    "seconds": 0.165
+  },
+  "determinism": {
+    "pass": true,
+    "evidence": {
+      "hash_before": "f7456c3c4c5bbf8027945ebb316fc580e3fc93ebf7d3d3df276b19f4b58bb6e0",
+      "hash_after": "c8052a3ff2d57859a54ca7bfb11a7b3e162ae99fe39e837b07544f67cea5b749",
+      "end_tick": 1449,
+      "guild": true,
+      "delivered": 1
+    },
+    "seconds": 0.627
+  },
+  "npc-alone-year": {
+    "pass": true,
+    "evidence": {
+      "101": [
+        {
+          "tick": 24,
+          "ledger": {
+            "station_cash": 58,
+            "escrow": 6,
+            "paid_fees": 0,
+            "station_sand": 1,
+            "produced_sand": 1,
+            "crafted_tools": 0,
+            "tools_used": 0
+          },
+          "stock": 0,
+          "donated": 1,
+          "claimed": 1,
+          "npcDelivered": 0,
+          "produced": 1,
+          "used": 0,
+          "crafted": 0,
+          "last": "白露灵脉的两份开业灵砂已入库，等人沿驿路送往制器工坊。",
+          "guild_last": "谢修士2缺少药引，按社规从公库领取一株晨露草。"
+        },
+        {
+          "tick": 168,
+          "ledger": {
+            "station_cash": 64,
+            "escrow": 0,
+            "paid_fees": 0,
+            "station_sand": 6,
+            "produced_sand": 4,
+            "crafted_tools": 0,
+            "tools_used": 0
+          },
+          "stock": 6,
+          "donated": 7,
+          "claimed": 1,
+          "npcDelivered": 1,
+          "produced": 4,
+          "used": 0,
+          "crafted": 0,
+          "last": "行会商队交割灵砂，买方的六枚灵钱转入发货站。",
+          "guild_last": "沈修士777值日入圃采了一株晨露草，实收入社库。"
+        },
+        {
+          "tick": 720,
+          "ledger": {
+            "station_cash": 64,
+            "escrow": 0,
+            "paid_fees": 0,
+            "station_sand": 6,
+            "produced_sand": 10,
+            "crafted_tools": 3,
+            "tools_used": 2
+          },
+          "stock": 12,
+          "donated": 16,
+          "claimed": 4,
+          "npcDelivered": 5,
+          "produced": 10,
+          "used": 2,
+          "crafted": 3,
+          "last": "行会商队交割灵砂，买方的六枚灵钱转入发货站。",
+          "guild_last": "沈修士777值日入圃采了一株晨露草，实收入社库。"
+        },
+        {
+          "tick": 2160,
+          "ledger": {
+            "station_cash": 64,
+            "escrow": 0,
+            "paid_fees": 0,
+            "station_sand": 5,
+            "produced_sand": 25,
+            "crafted_tools": 11,
+            "tools_used": 23
+          },
+          "stock": 8,
+          "donated": 16,
+          "claimed": 8,
+          "npcDelivered": 21,
+          "produced": 25,
+          "used": 23,
+          "crafted": 11,
+          "last": "行会商队交割灵砂，买方的六枚灵钱转入发货站。",
+          "guild_last": "叶修士59缺少药引，按社规从公库领取一株晨露草。"
+        },
+        {
+          "tick": 8640,
+          "ledger": {
+            "station_cash": 64,
+            "escrow": 0,
+            "paid_fees": 0,
+            "station_sand": 5,
+            "produced_sand": 103,
+            "crafted_tools": 50,
+            "tools_used": 140
+          },
+          "stock": 11,
+          "donated": 20,
+          "claimed": 9,
+          "npcDelivered": 99,
+          "produced": 103,
+          "used": 140,
+          "crafted": 50,
+          "last": "行会商队交割灵砂，买方的六枚灵钱转入发货站。",
+          "guild_last": "叶修士59缺少药引，按社规从公库领取一株晨露草。"
+        }
+      ],
+      "503": [
+        {
+          "tick": 24,
+          "ledger": {
+            "station_cash": 58,
+            "escrow": 6,
+            "paid_fees": 0,
+            "station_sand": 1,
+            "produced_sand": 1,
+            "crafted_tools": 0,
+            "tools_used": 0
+          },
+          "stock": 0,
+          "donated": 1,
+          "claimed": 1,
+          "npcDelivered": 0,
+          "produced": 1,
+          "used": 0,
+          "crafted": 0,
+          "last": "白露灵脉的两份开业灵砂已入库，等人沿驿路送往制器工坊。",
+          "guild_last": "林修士864缺少药引，按社规从公库领取一株晨露草。"
+        },
+        {
+          "tick": 168,
+          "ledger": {
+            "station_cash": 64,
+            "escrow": 0,
+            "paid_fees": 0,
+            "station_sand": 6,
+            "produced_sand": 4,
+            "crafted_tools": 0,
+            "tools_used": 0
+          },
+          "stock": 5,
+          "donated": 6,
+          "claimed": 1,
+          "npcDelivered": 1,
+          "produced": 4,
+          "used": 0,
+          "crafted": 0,
+          "last": "行会商队交割灵砂，买方的六枚灵钱转入发货站。",
+          "guild_last": "程修士166值日入圃采了一株晨露草，实收入社库。"
+        },
+        {
+          "tick": 720,
+          "ledger": {
+            "station_cash": 64,
+            "escrow": 0,
+            "paid_fees": 0,
+            "station_sand": 6,
+            "produced_sand": 10,
+            "crafted_tools": 3,
+            "tools_used": 1
+          },
+          "stock": 12,
+          "donated": 14,
+          "claimed": 2,
+          "npcDelivered": 5,
+          "produced": 10,
+          "used": 1,
+          "crafted": 3,
+          "last": "行会商队交割灵砂，买方的六枚灵钱转入发货站。",
+          "guild_last": "程修士166值日入圃采了一株晨露草，实收入社库。"
+        },
+        {
+          "tick": 2160,
+          "ledger": {
+            "station_cash": 64,
+            "escrow": 0,
+            "paid_fees": 0,
+            "station_sand": 5,
+            "produced_sand": 21,
+            "crafted_tools": 9,
+            "tools_used": 17
+          },
+          "stock": 12,
+          "donated": 16,
+          "claimed": 4,
+          "npcDelivered": 17,
+          "produced": 21,
+          "used": 17,
+          "crafted": 9,
+          "last": "行会商队交割灵砂，买方的六枚灵钱转入发货站。",
+          "guild_last": "程修士166取随身余草一株捐入社库，仍留有自用药引。"
+        },
+        {
+          "tick": 8640,
+          "ledger": {
+            "station_cash": 64,
+            "escrow": 0,
+            "paid_fees": 0,
+            "station_sand": 5,
+            "produced_sand": 71,
+            "crafted_tools": 34,
+            "tools_used": 92
+          },
+          "stock": 12,
+          "donated": 16,
+          "claimed": 4,
+          "npcDelivered": 67,
+          "produced": 71,
+          "used": 92,
+          "crafted": 34,
+          "last": "行会商队交割灵砂，买方的六枚灵钱转入发货站。",
+          "guild_last": "程修士166取随身余草一株捐入社库，仍留有自用药引。"
+        }
+      ]
+    },
+    "seconds": 1.396
+  }
+}

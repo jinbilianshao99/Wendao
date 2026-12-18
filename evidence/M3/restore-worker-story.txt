@@ -1,0 +1,2 @@
+M3 worker OK: {"pregrowth": 183, "realm": "凡人", "finalHash": "0c902c05a79fafa663a54d90b56ff4d8f6de9c92262e362ea143665d8d239e0e"}
+Three-year seed 101 population (year,births,deaths,alive): [(1, 10, 0, 1010), (2, 39, 0, 1039), (3, 58, 0, 1058)]

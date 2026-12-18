@@ -1,0 +1,3 @@
+PASS migration+fresh process+replay marketfavor at 31 → 36 13 old snapshot keys unchanged on LOAD
+PASS migration+fresh process+replay activecombat at 31 → 32 13 old snapshot keys unchanged on LOAD
+PASS migration+fresh process+replay m5wanderer at 64 → 65 9 old snapshot keys unchanged on LOAD

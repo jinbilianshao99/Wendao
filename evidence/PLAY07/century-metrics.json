@@ -1,0 +1,44 @@
+{
+  "seed": 101,
+  "years": 100,
+  "elapsed_s": 15.312,
+  "maxrss_kib": 9808,
+  "last": {
+    "alive": 1179,
+    "births": 1227,
+    "deaths": 1048,
+    "deciders": 1099,
+    "diverse": 1098,
+    "events": 11629375,
+    "everMissedRation": 0,
+    "failures": 95,
+    "hash": "b765ce397a74cbe74c1a9ee76e017d58b086cdcbecd8b861f7b5a62d820d4323",
+    "invariantViolations": 0,
+    "items": 24,
+    "jobs": [
+      0,
+      1971105,
+      6482465,
+      0,
+      615089,
+      386477,
+      0,
+      624940
+    ],
+    "nonwaiting": 10080076,
+    "promotions": 2264,
+    "realms": [
+      613,
+      0,
+      0,
+      0,
+      566
+    ],
+    "regions": 32,
+    "sects": 8,
+    "seed": 101,
+    "tick": 864000,
+    "withoutAlternative": 0,
+    "year": 100
+  }
+}

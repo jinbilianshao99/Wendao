@@ -1,0 +1,665 @@
+{
+  "run": "r1",
+  "seed": 307,
+  "years": 100,
+  "wall_s": 31.583728,
+  "cpu_s": 31.473594,
+  "process_peak_kib_observed": 9808,
+  "annual_rows": 100,
+  "first_hash": "cfbfe3ec5fae18edef20ec55b6845b7554cb31addad1348ad135239dce3df140",
+  "end_hash": "6270fc4886484218852d2e068f4373c169303fe62c2f7785ffde0f6a6d403de4",
+  "end_alive": 1193,
+  "events": 11944278,
+  "nonwaiting": 10367594,
+  "births": 1263,
+  "deaths": 1070,
+  "measurements": [
+    {
+      "year": 1,
+      "wall_s": 0.22885,
+      "rss_kib": 5452,
+      "process_hwm_kib": 5632
+    },
+    {
+      "year": 2,
+      "wall_s": 0.463417,
+      "rss_kib": 5884,
+      "process_hwm_kib": 6140
+    },
+    {
+      "year": 3,
+      "wall_s": 0.767682,
+      "rss_kib": 5964,
+      "process_hwm_kib": 6140
+    },
+    {
+      "year": 4,
+      "wall_s": 0.903061,
+      "rss_kib": 6024,
+      "process_hwm_kib": 6140
+    },
+    {
+      "year": 5,
+      "wall_s": 1.1066,
+      "rss_kib": 6092,
+      "process_hwm_kib": 6140
+    },
+    {
+      "year": 6,
+      "wall_s": 1.25173,
+      "rss_kib": 6156,
+      "process_hwm_kib": 6156
+    },
+    {
+      "year": 7,
+      "wall_s": 1.40504,
+      "rss_kib": 6236,
+      "process_hwm_kib": 6236
+    },
+    {
+      "year": 8,
+      "wall_s": 1.551124,
+      "rss_kib": 6272,
+      "process_hwm_kib": 6272
+    },
+    {
+      "year": 9,
+      "wall_s": 1.70442,
+      "rss_kib": 6340,
+      "process_hwm_kib": 6340
+    },
+    {
+      "year": 10,
+      "wall_s": 1.862226,
+      "rss_kib": 6380,
+      "process_hwm_kib": 6380
+    },
+    {
+      "year": 11,
+      "wall_s": 1.992186,
+      "rss_kib": 6440,
+      "process_hwm_kib": 6440
+    },
+    {
+      "year": 12,
+      "wall_s": 2.204804,
+      "rss_kib": 6504,
+      "process_hwm_kib": 6504
+    },
+    {
+      "year": 13,
+      "wall_s": 2.415697,
+      "rss_kib": 6544,
+      "process_hwm_kib": 6544
+    },
+    {
+      "year": 14,
+      "wall_s": 2.632562,
+      "rss_kib": 6596,
+      "process_hwm_kib": 6596
+    },
+    {
+      "year": 15,
+      "wall_s": 2.90929,
+      "rss_kib": 6636,
+      "process_hwm_kib": 6636
+    },
+    {
+      "year": 16,
+      "wall_s": 3.070268,
+      "rss_kib": 6680,
+      "process_hwm_kib": 6680
+    },
+    {
+      "year": 17,
+      "wall_s": 3.272826,
+      "rss_kib": 6724,
+      "process_hwm_kib": 6724
+    },
+    {
+      "year": 18,
+      "wall_s": 3.620197,
+      "rss_kib": 6764,
+      "process_hwm_kib": 6764
+    },
+    {
+      "year": 19,
+      "wall_s": 3.953673,
+      "rss_kib": 6792,
+      "process_hwm_kib": 6792
+    },
+    {
+      "year": 20,
+      "wall_s": 4.668251,
+      "rss_kib": 6824,
+      "process_hwm_kib": 6824
+    },
+    {
+      "year": 21,
+      "wall_s": 5.23634,
+      "rss_kib": 6860,
+      "process_hwm_kib": 6860
+    },
+    {
+      "year": 22,
+      "wall_s": 5.682997,
+      "rss_kib": 6900,
+      "process_hwm_kib": 6900
+    },
+    {
+      "year": 23,
+      "wall_s": 6.054434,
+      "rss_kib": 6936,
+      "process_hwm_kib": 6936
+    },
+    {
+      "year": 24,
+      "wall_s": 6.462632,
+      "rss_kib": 6980,
+      "process_hwm_kib": 7164
+    },
+    {
+      "year": 25,
+      "wall_s": 6.781602,
+      "rss_kib": 6200,
+      "process_hwm_kib": 7284
+    },
+    {
+      "year": 26,
+      "wall_s": 7.726712,
+      "rss_kib": 6224,
+      "process_hwm_kib": 7284
+    },
+    {
+      "year": 27,
+      "wall_s": 8.4574,
+      "rss_kib": 6260,
+      "process_hwm_kib": 7296
+    },
+    {
+      "year": 28,
+      "wall_s": 9.098068,
+      "rss_kib": 6292,
+      "process_hwm_kib": 7332
+    },
+    {
+      "year": 29,
+      "wall_s": 10.052382,
+      "rss_kib": 6328,
+      "process_hwm_kib": 7364
+    },
+    {
+      "year": 30,
+      "wall_s": 10.461529,
+      "rss_kib": 6360,
+      "process_hwm_kib": 7400
+    },
+    {
+      "year": 31,
+      "wall_s": 11.102094,
+      "rss_kib": 6404,
+      "process_hwm_kib": 7432
+    },
+    {
+      "year": 32,
+      "wall_s": 11.768056,
+      "rss_kib": 6464,
+      "process_hwm_kib": 7604
+    },
+    {
+      "year": 33,
+      "wall_s": 12.567862,
+      "rss_kib": 6496,
+      "process_hwm_kib": 7604
+    },
+    {
+      "year": 34,
+      "wall_s": 13.107106,
+      "rss_kib": 6512,
+      "process_hwm_kib": 7604
+    },
+    {
+      "year": 35,
+      "wall_s": 13.265228,
+      "rss_kib": 6544,
+      "process_hwm_kib": 7716
+    },
+    {
+      "year": 36,
+      "wall_s": 13.423059,
+      "rss_kib": 6560,
+      "process_hwm_kib": 7716
+    },
+    {
+      "year": 37,
+      "wall_s": 13.578489,
+      "rss_kib": 6604,
+      "process_hwm_kib": 7832
+    },
+    {
+      "year": 38,
+      "wall_s": 13.725522,
+      "rss_kib": 6636,
+      "process_hwm_kib": 7832
+    },
+    {
+      "year": 39,
+      "wall_s": 13.90032,
+      "rss_kib": 6676,
+      "process_hwm_kib": 7908
+    },
+    {
+      "year": 40,
+      "wall_s": 14.192333,
+      "rss_kib": 6724,
+      "process_hwm_kib": 7948
+    },
+    {
+      "year": 41,
+      "wall_s": 14.336836,
+      "rss_kib": 6756,
+      "process_hwm_kib": 7996
+    },
+    {
+      "year": 42,
+      "wall_s": 14.467263,
+      "rss_kib": 6780,
+      "process_hwm_kib": 8028
+    },
+    {
+      "year": 43,
+      "wall_s": 14.665678,
+      "rss_kib": 6808,
+      "process_hwm_kib": 8052
+    },
+    {
+      "year": 44,
+      "wall_s": 15.053504,
+      "rss_kib": 6840,
+      "process_hwm_kib": 8064
+    },
+    {
+      "year": 45,
+      "wall_s": 15.361785,
+      "rss_kib": 6852,
+      "process_hwm_kib": 8096
+    },
+    {
+      "year": 46,
+      "wall_s": 15.753645,
+      "rss_kib": 6876,
+      "process_hwm_kib": 8108
+    },
+    {
+      "year": 47,
+      "wall_s": 16.041892,
+      "rss_kib": 6896,
+      "process_hwm_kib": 8132
+    },
+    {
+      "year": 48,
+      "wall_s": 16.482297,
+      "rss_kib": 6928,
+      "process_hwm_kib": 8152
+    },
+    {
+      "year": 49,
+      "wall_s": 16.917789,
+      "rss_kib": 6980,
+      "process_hwm_kib": 8184
+    },
+    {
+      "year": 50,
+      "wall_s": 17.236803,
+      "rss_kib": 7008,
+      "process_hwm_kib": 8248
+    },
+    {
+      "year": 51,
+      "wall_s": 17.50323,
+      "rss_kib": 7044,
+      "process_hwm_kib": 8312
+    },
+    {
+      "year": 52,
+      "wall_s": 17.938988,
+      "rss_kib": 7072,
+      "process_hwm_kib": 8312
+    },
+    {
+      "year": 53,
+      "wall_s": 18.471451,
+      "rss_kib": 7116,
+      "process_hwm_kib": 8312
+    },
+    {
+      "year": 54,
+      "wall_s": 18.812039,
+      "rss_kib": 7140,
+      "process_hwm_kib": 8384
+    },
+    {
+      "year": 55,
+      "wall_s": 19.138356,
+      "rss_kib": 7172,
+      "process_hwm_kib": 8408
+    },
+    {
+      "year": 56,
+      "wall_s": 19.358708,
+      "rss_kib": 7200,
+      "process_hwm_kib": 8440
+    },
+    {
+      "year": 57,
+      "wall_s": 19.610699,
+      "rss_kib": 7224,
+      "process_hwm_kib": 8468
+    },
+    {
+      "year": 58,
+      "wall_s": 19.842167,
+      "rss_kib": 7244,
+      "process_hwm_kib": 8492
+    },
+    {
+      "year": 59,
+      "wall_s": 20.114239,
+      "rss_kib": 7264,
+      "process_hwm_kib": 8512
+    },
+    {
+      "year": 60,
+      "wall_s": 20.411019,
+      "rss_kib": 7284,
+      "process_hwm_kib": 8532
+    },
+    {
+      "year": 61,
+      "wall_s": 20.682049,
+      "rss_kib": 7308,
+      "process_hwm_kib": 8552
+    },
+    {
+      "year": 62,
+      "wall_s": 20.970923,
+      "rss_kib": 7336,
+      "process_hwm_kib": 8576
+    },
+    {
+      "year": 63,
+      "wall_s": 21.248433,
+      "rss_kib": 7360,
+      "process_hwm_kib": 8604
+    },
+    {
+      "year": 64,
+      "wall_s": 21.540909,
+      "rss_kib": 7384,
+      "process_hwm_kib": 8628
+    },
+    {
+      "year": 65,
+      "wall_s": 21.788279,
+      "rss_kib": 7424,
+      "process_hwm_kib": 8652
+    },
+    {
+      "year": 66,
+      "wall_s": 22.067043,
+      "rss_kib": 7444,
+      "process_hwm_kib": 8692
+    },
+    {
+      "year": 67,
+      "wall_s": 22.351842,
+      "rss_kib": 7472,
+      "process_hwm_kib": 8712
+    },
+    {
+      "year": 68,
+      "wall_s": 22.622898,
+      "rss_kib": 7500,
+      "process_hwm_kib": 8740
+    },
+    {
+      "year": 69,
+      "wall_s": 22.920829,
+      "rss_kib": 7520,
+      "process_hwm_kib": 8768
+    },
+    {
+      "year": 70,
+      "wall_s": 23.180627,
+      "rss_kib": 7540,
+      "process_hwm_kib": 8788
+    },
+    {
+      "year": 71,
+      "wall_s": 23.524809,
+      "rss_kib": 7572,
+      "process_hwm_kib": 8936
+    },
+    {
+      "year": 72,
+      "wall_s": 23.755861,
+      "rss_kib": 7596,
+      "process_hwm_kib": 8968
+    },
+    {
+      "year": 73,
+      "wall_s": 23.988609,
+      "rss_kib": 7608,
+      "process_hwm_kib": 8968
+    },
+    {
+      "year": 74,
+      "wall_s": 24.324706,
+      "rss_kib": 7620,
+      "process_hwm_kib": 8968
+    },
+    {
+      "year": 75,
+      "wall_s": 24.605713,
+      "rss_kib": 9200,
+      "process_hwm_kib": 9200
+    },
+    {
+      "year": 76,
+      "wall_s": 24.811224,
+      "rss_kib": 9228,
+      "process_hwm_kib": 9228
+    },
+    {
+      "year": 77,
+      "wall_s": 25.126894,
+      "rss_kib": 9256,
+      "process_hwm_kib": 9256
+    },
+    {
+      "year": 78,
+      "wall_s": 25.33169,
+      "rss_kib": 9292,
+      "process_hwm_kib": 9292
+    },
+    {
+      "year": 79,
+      "wall_s": 25.653617,
+      "rss_kib": 9312,
+      "process_hwm_kib": 9312
+    },
+    {
+      "year": 80,
+      "wall_s": 25.876799,
+      "rss_kib": 9324,
+      "process_hwm_kib": 9324
+    },
+    {
+      "year": 81,
+      "wall_s": 26.156804,
+      "rss_kib": 9368,
+      "process_hwm_kib": 9368
+    },
+    {
+      "year": 82,
+      "wall_s": 26.363465,
+      "rss_kib": 9396,
+      "process_hwm_kib": 9396
+    },
+    {
+      "year": 83,
+      "wall_s": 26.668818,
+      "rss_kib": 9416,
+      "process_hwm_kib": 9416
+    },
+    {
+      "year": 84,
+      "wall_s": 26.852663,
+      "rss_kib": 9452,
+      "process_hwm_kib": 9452
+    },
+    {
+      "year": 85,
+      "wall_s": 27.25195,
+      "rss_kib": 9480,
+      "process_hwm_kib": 9480
+    },
+    {
+      "year": 86,
+      "wall_s": 27.502916,
+      "rss_kib": 9516,
+      "process_hwm_kib": 9516
+    },
+    {
+      "year": 87,
+      "wall_s": 27.921841,
+      "rss_kib": 9536,
+      "process_hwm_kib": 9536
+    },
+    {
+      "year": 88,
+      "wall_s": 28.216591,
+      "rss_kib": 9564,
+      "process_hwm_kib": 9564
+    },
+    {
+      "year": 89,
+      "wall_s": 28.609982,
+      "rss_kib": 9592,
+      "process_hwm_kib": 9592
+    },
+    {
+      "year": 90,
+      "wall_s": 28.885247,
+      "rss_kib": 9616,
+      "process_hwm_kib": 9616
+    },
+    {
+      "year": 91,
+      "wall_s": 29.215587,
+      "rss_kib": 9624,
+      "process_hwm_kib": 9624
+    },
+    {
+      "year": 92,
+      "wall_s": 29.739482,
+      "rss_kib": 9644,
+      "process_hwm_kib": 9644
+    },
+    {
+      "year": 93,
+      "wall_s": 30.175422,
+      "rss_kib": 9668,
+      "process_hwm_kib": 9668
+    },
+    {
+      "year": 94,
+      "wall_s": 30.416938,
+      "rss_kib": 9688,
+      "process_hwm_kib": 9688
+    },
+    {
+      "year": 95,
+      "wall_s": 30.586009,
+      "rss_kib": 9700,
+      "process_hwm_kib": 9700
+    },
+    {
+      "year": 96,
+      "wall_s": 30.812649,
+      "rss_kib": 9736,
+      "process_hwm_kib": 9736
+    },
+    {
+      "year": 97,
+      "wall_s": 31.003862,
+      "rss_kib": 9744,
+      "process_hwm_kib": 9744
+    },
+    {
+      "year": 98,
+      "wall_s": 31.198494,
+      "rss_kib": 9768,
+      "process_hwm_kib": 9768
+    },
+    {
+      "year": 99,
+      "wall_s": 31.38354,
+      "rss_kib": 9796,
+      "process_hwm_kib": 9796
+    },
+    {
+      "year": 100,
+      "wall_s": 31.576386,
+      "rss_kib": 9808,
+      "process_hwm_kib": 9808
+    }
+  ],
+  "process_hwm_change_10y_pct": [
+    {
+      "from": 10,
+      "to": 20,
+      "pct": 6.959
+    },
+    {
+      "from": 20,
+      "to": 30,
+      "pct": 8.441
+    },
+    {
+      "from": 30,
+      "to": 40,
+      "pct": 7.405
+    },
+    {
+      "from": 40,
+      "to": 50,
+      "pct": 3.775
+    },
+    {
+      "from": 50,
+      "to": 60,
+      "pct": 3.443
+    },
+    {
+      "from": 60,
+      "to": 70,
+      "pct": 3.0
+    },
+    {
+      "from": 70,
+      "to": 80,
+      "pct": 6.099
+    },
+    {
+      "from": 80,
+      "to": 90,
+      "pct": 3.132
+    },
+    {
+      "from": 90,
+      "to": 100,
+      "pct": 1.997
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+/build/
+/out/
+__pycache__/
+*.pyc
+/ui/node_modules/
+/ui/dist/
+/ui/bin/
+/runtime/linux-x64/
+/MANIFEST.sha256

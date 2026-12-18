@@ -1,0 +1,56 @@
+{
+  "worker": "2a192d34cd35a94c74a86827b85fe643f96047ea7b212f85e3bf0dff87a55ca3",
+  "purpose": "equivalence of the executable actually shipped against three-run dynamics cohort; not a timing sample",
+  "perSeed": {
+    "101": {
+      "years": 100,
+      "final": "fc2bede904e529e191e791c931a9c8cbe803505e95360fb42f2e30c43b13fdcd",
+      "all_public_fields_match": true
+    },
+    "211": {
+      "years": 100,
+      "final": "b6ac986d16e0a9dac9bc52836068214d24a7bc66fdb32bcb2577bd5a701e8dbd",
+      "all_public_fields_match": true
+    },
+    "307": {
+      "years": 100,
+      "final": "6270fc4886484218852d2e068f4373c169303fe62c2f7785ffde0f6a6d403de4",
+      "all_public_fields_match": true
+    },
+    "401": {
+      "years": 100,
+      "final": "1b68d580b45336f0249e9558c9ba3374b6791c8ec512b97b8356595b1a02c497",
+      "all_public_fields_match": true
+    },
+    "503": {
+      "years": 100,
+      "final": "35bee225a7df8aacb794d27a824f5f0223fbb6130143502c205cfa7dc11f289e",
+      "all_public_fields_match": true
+    },
+    "601": {
+      "years": 100,
+      "final": "63a73fce8f825737b61ff4c714107f0a3f9f66d65e16e26c141bb852c4badc8e",
+      "all_public_fields_match": true
+    },
+    "701": {
+      "years": 100,
+      "final": "f7c7692ca9847d315ec2b1d613159043af4b7eb67d9f98c8d1367cda4ca39e3e",
+      "all_public_fields_match": true
+    },
+    "809": {
+      "years": 100,
+      "final": "8bea3855a8231d1d0ea7a965d185d988487d023929ef1ce5828b33e90f8329e4",
+      "all_public_fields_match": true
+    },
+    "907": {
+      "years": 100,
+      "final": "688ee1397759476ee417444cf1bbd541b5db1ffe4062c56ed57c3af9a515eccd",
+      "all_public_fields_match": true
+    },
+    "1009": {
+      "years": 100,
+      "final": "f775e3729acddb0e2db7ea120177f36a877c7f457780aeb047cade31dcfdd634",
+      "all_public_fields_match": true
+    }
+  }
+}

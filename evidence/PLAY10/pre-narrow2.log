@@ -1,0 +1,11 @@
+PASS: world gazetteer with original setting
+PASS: visible SVG world atlas viewport {"page":705,"screen":720}
+PASS: real map zoom, keyboard pan and overview
+PASS: 32 public records toggle without revealing stock or allowing remote travel
+PASS: keyboard joins live organization
+PASS: coordinate duty changes engine revision and sect state
+PASS: school lesson consumed merit for 12 cultivation
+PASS: explicit leave retained training ledger
+PASS: map marker and move: 6
+PASS: renderer reload preserved world
+QA10_UI_OK {"mode":"narrow","checks":["world gazetteer with original setting","visible SVG world atlas viewport {\"page\":705,\"screen\":720}","real map zoom, keyboard pan and overview","32 public records toggle without revealing stock or allowing remote travel","keyboard joins live organization","coordinate duty changes engine revision and sect state","school lesson consumed merit for 12 cultivation","explicit leave retained training ledger","map marker and move: 6","renderer reload preserved world"]}

@@ -1,0 +1,6 @@
+PASS: 新建旅程→采药 real pointer; +1h/+1 herb
+PASS: keyboard joins guild; pointer donation/claim visibly change real herb balance
+PASS: real mouse accepts waybill, travels actual route, settles payment exactly once: +2 coins
+PASS: save confirmation by pointer and 24-hour world advance via Tab/Enter
+PASS: renderer reload restores unsaved live state (not old save)
+QA07_UI_OK {"mode":"hot","checks":["新建旅程→采药 real pointer; +1h/+1 herb","keyboard joins guild; pointer donation/claim visibly change real herb balance","real mouse accepts waybill, travels actual route, settles payment exactly once: +2 coins","save confirmation by pointer and 24-hour world advance via Tab/Enter","renderer reload restores unsaved live state (not old save)"],"evidence":{"positions":[],"verification":[],"receipt":"最近一笔　交付货物 · 第 9 → 10 时。 灵钱 24 → 26。","tick":10,"trusted":["新建旅程","采药","药社","登记入社","捐出一株药草","领取一株药草","驿路","接下运单","出发去第 6 境","交付货物","行囊：新建 / 存读档 · 有未保存的进展","保存","确认存档"]}}

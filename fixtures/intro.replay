@@ -1,0 +1,13 @@
+ASCENSION-REPLAY 1
+seed 101
+# hour 0: player reserves 4 coins; elder meditates, due at hour 2
+at 0 0 1 1 1 pay 2 4
+at 0 0 2 1 3 retreat 2
+# NPC's retreat uses the same intent rules; accepted duplicate returns same receipt
+at 1 1 2 2 2 retreat 2
+at 1 0 1 1 1 pay 2 4
+# reject missing funds without changing RNG, balances or the event chain
+at 3 3 1 2 1 pay 2 99
+pause 4
+observe 4 100
+end 72

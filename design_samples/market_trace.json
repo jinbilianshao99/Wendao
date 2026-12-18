@@ -1,0 +1,182 @@
+{
+  "fixtureVersion": 1,
+  "note": "静态标准验收夹具。t=0断桥；演算只展示可归因的这个交易链；t=24日界消费在此夹具窗口外。seed=101，动作刻度已给定，不代表真实游戏运行。",
+  "initial": {
+    "grower": {
+      "item.dawn_grass": 12,
+      "money.coin": 0
+    },
+    "merchant": {
+      "money.coin": 20
+    },
+    "carrier": {
+      "money.coin": 0
+    },
+    "clinic": {
+      "item.dose": 2,
+      "money.coin": 30
+    }
+  },
+  "events": [
+    {
+      "id": 1,
+      "tick": 0,
+      "kind": "RouteClosed",
+      "parents": [],
+      "entries": []
+    },
+    {
+      "id": 2,
+      "tick": 1,
+      "kind": "OrderAccepted",
+      "parents": [
+        1
+      ],
+      "entries": []
+    },
+    {
+      "id": 3,
+      "tick": 2,
+      "kind": "ShipmentPurchased",
+      "parents": [
+        2
+      ],
+      "entries": [
+        [
+          "merchant",
+          "money.coin",
+          -12
+        ],
+        [
+          "grower",
+          "money.coin",
+          12
+        ],
+        [
+          "grower",
+          "item.dawn_grass",
+          -4
+        ],
+        [
+          "merchant",
+          "item.dawn_grass",
+          4
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "tick": 2,
+      "kind": "FreightPaid",
+      "parents": [
+        2
+      ],
+      "entries": [
+        [
+          "merchant",
+          "money.coin",
+          -4
+        ],
+        [
+          "carrier",
+          "money.coin",
+          4
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "tick": 10,
+      "kind": "ShipmentDelivered",
+      "parents": [
+        3,
+        4
+      ],
+      "entries": [
+        [
+          "merchant",
+          "item.dawn_grass",
+          -4
+        ],
+        [
+          "clinic",
+          "item.dawn_grass",
+          4
+        ],
+        [
+          "clinic",
+          "money.coin",
+          -20
+        ],
+        [
+          "merchant",
+          "money.coin",
+          20
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "tick": 12,
+      "kind": "CraftCompleted",
+      "parents": [
+        5
+      ],
+      "recipe": "recipe.basic_med",
+      "entries": [
+        [
+          "clinic",
+          "item.dawn_grass",
+          -2
+        ],
+        [
+          "clinic",
+          "item.dose",
+          1
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "tick": 14,
+      "kind": "CraftCompleted",
+      "parents": [
+        6
+      ],
+      "recipe": "recipe.basic_med",
+      "entries": [
+        [
+          "clinic",
+          "item.dawn_grass",
+          -2
+        ],
+        [
+          "clinic",
+          "item.dose",
+          1
+        ]
+      ]
+    }
+  ],
+  "expected": {
+    "grower": {
+      "item.dawn_grass": 8,
+      "money.coin": 12
+    },
+    "merchant": {
+      "money.coin": 24,
+      "item.dawn_grass": 0
+    },
+    "carrier": {
+      "money.coin": 4
+    },
+    "clinic": {
+      "item.dose": 4,
+      "money.coin": 10,
+      "item.dawn_grass": 0
+    }
+  },
+  "counterfactual": {
+    "cash12": "改为资金12枚时，采购3株9钱+运费3钱可成；直接采购4株并一次支付运费应拒绝。"
+  }
+}

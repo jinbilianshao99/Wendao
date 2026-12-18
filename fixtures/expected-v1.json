@@ -1,0 +1,9 @@
+{
+  "contract": "WDC1 / schema 1 / rules m1.1 / PCG32-XSH-RR-1",
+  "cases": {
+    "silent": {"sha256":"c011d985917e1256aa7434b71c71fd7a53a9c3d5a116cd717fb06e6cc9b9d37d","events":4,"acceptedReceipts":0,"rejectedReceipts":0,"queries":0,"pauses":0},
+    "observer": {"sha256":"c011d985917e1256aa7434b71c71fd7a53a9c3d5a116cd717fb06e6cc9b9d37d","events":4,"acceptedReceipts":0,"rejectedReceipts":0,"queries":100,"pauses":2},
+    "rejected": {"sha256":"c011d985917e1256aa7434b71c71fd7a53a9c3d5a116cd717fb06e6cc9b9d37d","events":4,"acceptedReceipts":0,"rejectedReceipts":1,"queries":0,"pauses":0},
+    "intro": {"sha256":"565bd4efb2108a9c51d6fdb3d614c57d72f7469408014c78a401f653a81cda18","events":10,"acceptedReceipts":4,"rejectedReceipts":1,"queries":100,"pauses":1}
+  }
+}

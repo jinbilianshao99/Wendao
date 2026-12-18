@@ -1,0 +1,8 @@
+start actor=41 root_bp=12000 catalysts=1
+t=6 action=1 event=practice_done hours=6 q=0->72 realm=mortal materials_committed=0 chance_bp=0
+early promotion=insufficient_progress catalysts=1
+t=12 action=3 event=taught hours=6 q=72->72 realm=mortal materials_committed=0 chance_bp=0
+t=15 action=4 event=practice_done hours=3 q=72->108 realm=mortal materials_committed=0 chance_bp=0
+resend=duplicate catalysts=0
+t=16 action=5 event=breakthrough_failed hours=1 q=108->86 realm=mortal materials_committed=1 chance_bp=5500 roll_bp=6461
+attempts=1 spent=1 catalysts=0

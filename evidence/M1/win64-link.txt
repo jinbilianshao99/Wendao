@@ -1,0 +1,20 @@
+-- The CXX compiler identification is GNU 14.0.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: <cloud-root>/cross/sys/usr/bin/x86_64-w64-mingw32-g++-posix - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: <cloud-root>/ascension-m1-20261217/win64
+[1/5] Building CXX object CMakeFiles/sim-core.dir/src/digest.cpp.obj
+[2/5] Building CXX object CMakeFiles/sim-cli.dir/cli/main.cpp.obj
+[3/5] Building CXX object CMakeFiles/sim-core.dir/src/kernel.cpp.obj
+[4/5] Linking CXX static library libsim-core.a
+[5/5] Linking CXX executable sim-cli.exe
+../win64/sim-cli.exe: PE32+ executable for MS Windows 5.02 (console), x86-64, 18 sections
+	DLL Name: KERNEL32.dll
+	DLL Name: msvcrt.dll
+	DLL Name: libgcc_s_seh-1.dll
+	DLL Name: libstdc++-6.dll
+compile/link exit 0; Windows runtime: NOT RUN

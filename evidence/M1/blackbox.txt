@@ -1,0 +1,9 @@
+PASS T01.1 separate-process byte replay and independent SHA-256
+PASS T01.2 hundred distributed observations/pauses are pure; unattended world changes
+PASS T02.1 rejected command and empty control identical at commit boundary
+PASS T02.2 same rejection idempotent, changed payload conflicts, fresh stochastic action matches idle
+PASS T02.3 simultaneous lifespan expiry/cancellation once; earlier completion still occurs
+PASS stable ordering and conserved settlement for independent actors
+PASS shipped intro replay round-trip via two output formats
+PASS three malformed/unsupported replay records rejected with exit 2
+PASS 8/8 groups; 30 independent CLI launches; seed101 h72 c011d985917e1256aa7434b71c71fd7a53a9c3d5a116cd717fb06e6cc9b9d37d

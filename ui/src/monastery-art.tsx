@@ -1,0 +1,15 @@
+import React from 'react';
+// A hand-drawn frontispiece, not a location marker or an imported illustration.
+export function MonasteryArt(){
+ const pine=(x:number,y:number,h:number)=> <g key={x} transform={'translate('+x+' '+y+') scale('+h+')'} fill="#193c37"><path d="M0 0q3-18 0-38l4 2 1 14 7-7 1 1-8 11-1 17z"/><path d="m-19-22 8-7-2-2 8 1 6-7 6 6-2 3 10 4-7 2-9-3-7 1zM5-30l7-5 4 1 3-2 5 5-8 2zM-9-34l4-5 3 1 4-6 5 4 4 3-8 1-5-1z"/></g>;
+ const tower=(x:number,y:number,k:number)=> <g key={x} transform={'translate('+x+' '+y+') scale('+k+')'}><path d="M-18-1h36v4h-36z" fill="#6f7761"/><path d="M-13-13h26v13h-26z" fill="#b7b59a"/><path d="M-13-13h3V0h-3zm7 0h2V0h-2zm10 0h2V0H4zm7 0h2V0h-2z" fill="#264b43"/><path d="m-23-12 8-2 13-9 8 1 9 7 10 1-4 3-36 1z" fill="#254940"/><path d="M-16-14 0-21l6 0 10 7" fill="none" stroke="#718a73" strokeWidth=".9"/></g>;
+ return <svg className="monasteryArt" viewBox="0 0 680 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="dawn10" x2="0" y2="1"><stop stopColor="#cfdacf"/><stop offset="1" stopColor="#f4ead3"/></linearGradient><linearGradient id="cliff10" x2=".25" y2="1"><stop stopColor="#819781"/><stop offset=".48" stopColor="#547263"/><stop offset="1" stopColor="#a5b39a"/></linearGradient></defs><path fill="url(#dawn10)" d="M0 0h680v380H0z"/><circle cx="483" cy="79" r="31" fill="#c77c59"/><g fill="#a2b3a2"><path d="M0 148 62 110l23 5 34-29 43 21 41-26 26 6 28-30 35 13 19-9 50 42 30-13 22 6 37-38 33 15 16-11 51 39 32-40 30-8 54 30 54-20v154H0z"/></g><path d="m0 166 45-28 24 7 35-37 20 2 21-28 22-3 33 47 26-10 35 29 20-4 39-51 16 5 12-19 42 38 28-11 7 10 38-17 29 3 10-23 31 9 28 36 23-16 33 9 12-19 41-10 50 25v100H0z" fill="#8ca696"/><path d="M0 191q87-48 170-22t164-3q84-37 178-17t168-1v39q-85 13-155 0t-182 14q-106 18-196-2T0 215z" fill="#e6e7d7" opacity=".85"/>
+ <path d="m0 160 30-32 15 2 26-35 26 14 13 25 23-3 26 21 24 2 8 16 23 4 16 26 29 8 21 26-68 8-27 20-46 1-50 54L0 338z" fill="#6c8979"/>
+ <path d="m680 60-60 33-12 31-18 2-17 26-38 5-14 23-40 8-20 18-32 1-19 27-16 2-15 26-34 7-17 27-21 3-9 19-30 9-28 24-19 1-13 28h472z" fill="url(#cliff10)"/>
+ <g fill="none" stroke="#314e43" strokeWidth="1.15" opacity=".55">{Array.from({length:36},(_,i)=>{const x=337+i*10,y=298-i*5+(i%3)*2;return <path key={i} d={'M'+x+' '+y+'l-5 9 -1 10 -8 15m8-18 -3 11 -5 7'}/>})}</g>
+ <path d="M107 380q7-17 36-26t28-20q-2-7-25-7c46-19 77-12 92-31 19-24 47-23 60-35-5 16-42 19-49 39-11 18-39 21-46 24 36 8 41 17 12 30-36 16-41 22-44 26z" fill="#afbda7"/><path d="m220 380 56-35q38-2 48-13t35-15q14-4-1-10c-10-6 47-11 48-23s-15-9-5-16l37-15 8-14 28-8" fill="none" stroke="#e0cf9f" strokeWidth="2.4"/>
+ <g>{tower(480,196,1.32)}{tower(448,210,.68)}{tower(531,167,.56)}</g>
+ <path d="m0 255 47-14 11 6 47-11 35 9 24 12 27 1 41 14-26 17-31 1-32 14-26 1-40 25-25 4-26 29-26 7z" fill="#3f6055"/>
+ {[[34,245,1.87],[75,245,1.12],[123,246,.86],[198,265,.48],[399,240,.55],[437,218,.5],[585,135,.98],[620,115,1.32],[657,95,1.86]].map(([x,y,h])=>pine(x,y,h))}
+ <g stroke="#435950" fill="none" strokeWidth="1.5"><path d="m327 76 6-2 6 3 4-5 5-1m-62 27 4-2 4 2 4-4m26-16 4-1 4 2 3-3"/></g></svg>
+}

@@ -1,0 +1,14 @@
+✔ UTF-8 byte frames: one byte at a time and concatenated (33.974928ms)
+✔ bounded messages reject invalid size/encoding and non-objects (40.307397ms)
+✔ preload action boundary: valid set and limits (4.894549ms)
+✔ UI cannot submit files, arbitrary verbs, malformed ticks or unbounded actions (9.632987ms)
+✔ without desktop bridge the UI explains offline and never silently fabricates a world (463.78978ms)
+✔ observer UI with a synthetic read-only fixture hides third-party unknown facts and handles disconnect; not an actual worker test (344.629052ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4022.497504

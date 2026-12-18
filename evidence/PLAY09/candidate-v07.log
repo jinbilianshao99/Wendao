@@ -1,0 +1,2 @@
+PASS v07 original store read-only; active freight settle + 2 guild preserved, fresh process round-trip, independent replay audit: {"hash":"3908bb4df7f3f088bac66149fbc9ee5acc866c7b2fd64146f60d19d2c4833a45","journalEntries":6,"match":true,"tick":9}
+

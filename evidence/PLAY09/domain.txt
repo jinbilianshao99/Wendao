@@ -1,0 +1,2 @@
+seed 101: tick 24 actor 380 mode 1 gain 30
+45 ruin checks passed

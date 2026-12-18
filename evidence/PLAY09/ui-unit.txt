@@ -1,0 +1,27 @@
+✔ trust only the exact local document; permit anchors and safely encode special paths (11.914943ms)
+✔ query reflects worker-session lifecycle; reject/reload do not discard or invent progress (1172.82081ms)
+✔ absent worker gives an actionable startup reason, not an unhandled event (21.603995ms)
+✔ freight: quoted cards → checked command → limited-information destination and manual movement → fresh waybill (604.160326ms)
+✔ guild: no auto-enrolment, fresh rejection never changes membership or replays action (438.407798ms)
+✔ play06: only the bounded combat, medicine and letter vocabulary reaches the worker (3.822074ms)
+✔ play07: no UI-supplied reward, route, vote or inventory (0.771967ms)
+✔ UTF-8 byte frames: one byte at a time and concatenated (28.155785ms)
+✔ bounded messages reject invalid size/encoding and non-objects (125.007055ms)
+✔ preload action boundary: valid set and limits (28.086564ms)
+✔ UI cannot submit files, arbitrary verbs, malformed ticks or unbounded actions (0.959184ms)
+✔ 寻境只用最近快照报价, 不伪造收益；带事件ID提交、拒绝不改状态、结算后不能再提取 (678.363542ms)
+✔ 寻境踏勘无遗址不展示隐藏选项，不允许本地重刷新掷 (399.209829ms)
+✔ 寻境白名单仅收受合法遗址 ID，不接受前端指定报酬/地点 (8.680497ms)
+✔ 闻踪: navigation never sends commands; seek and guide use actual case IDs, disable with reason, handle stale without changing state (884.155009ms)
+✔ 手记: follows only visible ancestor IDs, reports missing link and filters independent entries (530.698948ms)
+✔ Tale commands accept positive safe case IDs only; cannot submit rewards or witnesses (1.220874ms)
+✔ without desktop bridge the UI explains offline and never silently fabricates a world (218.036393ms)
+✔ observer UI with a synthetic read-only fixture hides third-party unknown facts and handles disconnect; not an actual worker test (287.734936ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3329.993333

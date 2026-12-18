@@ -1,0 +1,5 @@
+源码等价候选包在新目录从零配置、构建、运行全部测试、安装并复跑。最终包另执行独立核查；最终 SHA 在聊天交付说明中。
+100% tests passed, 0 tests failed out of 53
+Total Test time (real) =  59.45 sec
+PASS: clean configure/build/install; four packaged fixtures replayed twice each; CTest enabled
+PASS: rebuilt packaged worker vs frozen worker, seed=101, 100 complete annual records; final_hash=fc2bede904e529e191e791c931a9c8cbe803505e95360fb42f2e30c43b13fdcd

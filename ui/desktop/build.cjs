@@ -1,0 +1,2 @@
+const esbuild=require('esbuild'),fs=require('node:fs'),path=require('node:path');
+(async()=>{const root=path.resolve(__dirname,'..'),dest=path.join(root,'dist');fs.mkdirSync(dest,{recursive:true});await esbuild.build({absWorkingDir:root,entryPoints:['src/index.tsx'],outfile:'dist/index.js',bundle:true,minify:true,legalComments:'eof',target:'chrome120',platform:'browser',format:'iife',define:{'process.env.NODE_ENV':'"production"'}});fs.copyFileSync(path.join(root,'src','index.html'),path.join(dest,'index.html'));})();
